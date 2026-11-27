@@ -1,0 +1,37 @@
+[
+ {
+  "name": "Lean ground beef, 454 g",
+  "price": "$5.45",
+  "store": "Farm Boy",
+  "address": "417 King Street North, Waterloo",
+  "proof": "proofs/lean-ground-beef-454-g.jpg"
+ },
+ {
+  "name": "Extra lean ground turkey, 450 g",
+  "price": "$5.99",
+  "store": "Food Basics",
+  "address": "851 Fischer-Hallman Rd, Kitchener",
+  "proof": "proofs/extra-lean-ground-turkey-450-g.jpg"
+ },
+ {
+  "name": "Coho salmon fillets (frozen/previously frozen)",
+  "price": "$9.99/lb",
+  "store": "Sobeys",
+  "address": "640 Parkside Drive, Waterloo",
+  "proof": "proofs/coho-salmon-fillets-frozen-previously-fr.jpg"
+ },
+ {
+  "name": "Gourmet mini yellow potatoes, 2 lb bag",
+  "price": "$0.99",
+  "store": "Food Basics",
+  "address": "851 Fischer-Hallman Rd, Kitchener",
+  "proof": "proofs/gourmet-mini-yellow-potatoes-2-lb-bag.jpg"
+ },
+ {
+  "name": "Yellow onions, bag",
+  "price": "$0.99",
+  "store": "Food Basics",
+  "address": "851 Fischer-Hallman Rd, Kitchener",
+  "proof": "proofs/yellow-onions-bag.jpg"
+ }
+]

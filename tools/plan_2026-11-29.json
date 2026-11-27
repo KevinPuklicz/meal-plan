@@ -1,0 +1,367 @@
+{
+ "week_of": "2026-11-29",
+ "flyer_dates": "Nov 26 – Dec 2",
+ "postal_code": "N2L3G1",
+ "shop_at": {
+  "name": "No Frills (Paul & Mallory's)",
+  "address": "24 Forwell Creek Rd, Waterloo"
+ },
+ "dinners": [
+  {
+   "day": "Sun Nov 29",
+   "name": "Cuban picadillo",
+   "time": "40 min",
+   "site": "A Cozy Kitchen",
+   "url": "https://www.acozykitchen.com/picadillo",
+   "note": "Naturally GF if you use water instead of the beef broth (or a GF-labelled broth). Use the 1 lb pack of lean beef (2/3 of the recipe: 2 small potatoes/1 russet, 1 pepper, 4 garlic cloves, 1/3 cup tomato paste) for dinner + 2 lunches. Olives and raisins optional; 2 eggs from the 18 pk. Serve over rice."
+  },
+  {
+   "day": "Mon Nov 30",
+   "name": "Tuscan chicken with spinach & sun-dried tomatoes",
+   "time": "30 min",
+   "site": "Well Plated",
+   "url": "https://www.wellplated.com/tuscan-chicken/",
+   "note": "No flour, GF as written; use dry white wine or the GF-labelled chicken broth, and check the Italian seasoning label. Halve it: 2 small breasts (~3/4 lb), 3 oz spinach, 1/4 cup each wine and half-and-half. Serve with rice or roasted mini potatoes."
+  },
+  {
+   "day": "Tue Dec 1",
+   "name": "Shrimp & broccoli stir-fry",
+   "time": "20 min",
+   "site": "Damn Delicious",
+   "url": "https://damndelicious.net/2015/01/16/easy-shrimp-broccoli-stir-fry/",
+   "note": "Substitute GF tamari for the soy sauce and leave out the oyster sauce (usually contains wheat) — add 1 extra tbsp tamari + 1 tsp honey instead; check the sriracha label. Halve it: the 300 g bag of shrimp, ~12 oz broccoli. Serve over rice."
+  },
+  {
+   "day": "Wed Dec 2",
+   "name": "Thai basil ground turkey",
+   "time": "20 min",
+   "site": "Slender Kitchen",
+   "url": "https://slenderkitchen.com/recipe/spicy-thai-basil-ground-turkey",
+   "note": "Substitute GF tamari for the soy sauce and check the chili garlic sauce label. Use the 450 g pack of turkey (about 3/4 of the recipe). Regular basil works if there's no Thai basil. Serve over rice with sautéed bok choy."
+  },
+  {
+   "day": "Thu Dec 3",
+   "name": "Sweet potato black bean tacos",
+   "time": "35 min",
+   "site": "A Couple Cooks",
+   "url": "https://www.acouplecooks.com/sweet-potato-black-bean-tacos",
+   "note": "Use corn tortillas (check they're 100% corn / GF — not flour). Halve the sweet potatoes (~1 lb); use the whole can of beans. Top with sliced avocado, red onion, cilantro and lime."
+  },
+  {
+   "day": "Fri Dec 4",
+   "name": "Sheet pan salmon with green beans & potatoes",
+   "time": "40 min",
+   "site": "Buns In My Oven",
+   "url": "https://www.bunsinmyoven.com/sheet-pan-salmon-with-green-beans-potatoes",
+   "note": "GF as written; check the Italian seasoning label. Halve it: ~3/4 lb salmon (thaw the coho Thursday night), 1 lb mini potatoes, 1/2 lb green beans, 3 tbsp garlic butter."
+  }
+ ],
+ "groceries": [
+  {
+   "section": "Proteins",
+   "name": "Lean ground beef, 454 g",
+   "qty": "1 pack",
+   "price": "$5.45",
+   "est": 5.45,
+   "note": "Sunday picadillo. Ad is Farm Boy 'Blue Ribbon' lean; match depends on No Frills accepting it as comparable (No Frills extra lean is $8.99/lb).",
+   "match": {
+    "flyer_id": 8235916,
+    "item_id": 1055667911
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "Boneless skinless chicken breast",
+   "qty": "~3/4 lb (2 small)",
+   "price": "$4.88/lb",
+   "est": 3.66,
+   "note": "No Frills sale. Monday Tuscan chicken."
+  },
+  {
+   "section": "Proteins",
+   "name": "SeaQuest raw Pacific white shrimp, 16–20/lb, 300 g (frozen)",
+   "qty": "1 bag",
+   "price": "$6.50",
+   "est": 6.5,
+   "note": "No Frills sale. Tuesday stir-fry; thaw Monday night."
+  },
+  {
+   "section": "Proteins",
+   "name": "Extra lean ground turkey, 450 g",
+   "qty": "1 pack",
+   "price": "$5.99",
+   "est": 5.99,
+   "note": "Wednesday Thai basil turkey. Ad is Food Basics' Life Smart brand; match depends on No Frills carrying a comparable 450 g pack.",
+   "match": {
+    "flyer_id": 8234786,
+    "item_id": 1055696182
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "Coho salmon fillets (frozen/previously frozen)",
+   "qty": "~3/4 lb",
+   "price": "$9.99/lb",
+   "est": 7.49,
+   "note": "Friday sheet pan. Sobeys ad; ask for the same price on No Frills salmon fillets.",
+   "match": {
+    "flyer_id": 8237821,
+    "item_id": 1055946070
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "Half-and-half cream, 473 ml",
+   "qty": "1",
+   "price": "~$2.49",
+   "est": 2.49,
+   "note": "Monday Tuscan chicken."
+  },
+  {
+   "section": "Proteins",
+   "name": "Gray Ridge or Prestige large white eggs, 18 pk",
+   "qty": "1",
+   "price": "$4.99",
+   "est": 4.99,
+   "note": "Weekly staple — breakfast hash (also 2 for Sunday's picadillo). No Frills sale: 18 pk for $4.99 beats a regular dozen."
+  },
+  {
+   "section": "Produce",
+   "name": "Gourmet mini yellow potatoes, 2 lb bag",
+   "qty": "1",
+   "price": "$0.99",
+   "est": 0.99,
+   "note": "Sunday picadillo (in place of the russet) + Friday sheet pan.",
+   "match": {
+    "flyer_id": 8234786,
+    "item_id": 1055695601
+   }
+  },
+  {
+   "section": "Produce",
+   "name": "Yellow onions, bag",
+   "qty": "1",
+   "price": "$0.99",
+   "est": 0.99,
+   "note": "Picadillo, Thai turkey + breakfast hash.",
+   "match": {
+    "flyer_id": 8234786,
+    "item_id": 1055695601
+   }
+  },
+  {
+   "section": "Produce",
+   "name": "Farmer's Market sweet peppers, pkg of 4",
+   "qty": "1",
+   "price": "$4.99",
+   "est": 4.99,
+   "note": "No Frills sale. 1 for the picadillo, 1 spare + breakfast hash (2)."
+  },
+  {
+   "section": "Produce",
+   "name": "Broccoli crowns",
+   "qty": "~1 lb (2 crowns)",
+   "price": "$1.49",
+   "est": 1.49,
+   "note": "No Frills sale. Tuesday stir-fry."
+  },
+  {
+   "section": "Produce",
+   "name": "Baby bok choy",
+   "qty": "~3/4 lb",
+   "price": "$1.99/lb",
+   "est": 1.49,
+   "note": "No Frills sale. Wednesday side."
+  },
+  {
+   "section": "Produce",
+   "name": "Sweet potatoes",
+   "qty": "~1 lb (2 medium)",
+   "price": "$1.49/lb",
+   "est": 1.49,
+   "note": "No Frills sale. Thursday tacos."
+  },
+  {
+   "section": "Produce",
+   "name": "Avocados, pkg of 5",
+   "qty": "1",
+   "price": "$2.99",
+   "est": 2.99,
+   "note": "No Frills sale. Thursday tacos; extras for breakfasts."
+  },
+  {
+   "section": "Produce",
+   "name": "Cilantro",
+   "qty": "1 bunch",
+   "price": "$1.29",
+   "est": 1.29,
+   "note": "No Frills sale. Thursday tacos."
+  },
+  {
+   "section": "Produce",
+   "name": "Baby spinach, 142 g",
+   "qty": "1",
+   "price": "~$3.49",
+   "est": 3.49,
+   "note": "Monday Tuscan chicken (use about half)."
+  },
+  {
+   "section": "Produce",
+   "name": "Green beans",
+   "qty": "~1/2 lb",
+   "price": "~$2.99/lb",
+   "est": 1.5,
+   "note": "Friday sheet pan."
+  },
+  {
+   "section": "Produce",
+   "name": "Fresh basil",
+   "qty": "1 pack",
+   "price": "~$2.49",
+   "est": 2.49,
+   "note": "Wednesday Thai turkey (Thai basil if they have it)."
+  },
+  {
+   "section": "Produce",
+   "name": "Fresh parsley",
+   "qty": "1 bunch",
+   "price": "~$1.29",
+   "est": 1.29,
+   "note": "Monday + Friday garnish."
+  },
+  {
+   "section": "Produce",
+   "name": "Red onion",
+   "qty": "1",
+   "price": "~$0.79",
+   "est": 0.79,
+   "note": "Thursday tacos."
+  },
+  {
+   "section": "Produce",
+   "name": "Shallot",
+   "qty": "1",
+   "price": "~$0.60",
+   "est": 0.6,
+   "note": "Monday Tuscan chicken."
+  },
+  {
+   "section": "Produce",
+   "name": "Green onions",
+   "qty": "1 bunch",
+   "price": "~$1.29",
+   "est": 1.29,
+   "note": "Tuesday stir-fry."
+  },
+  {
+   "section": "Produce",
+   "name": "Fresh ginger",
+   "qty": "small knob",
+   "price": "~$0.50",
+   "est": 0.5,
+   "note": "Tuesday + Wednesday."
+  },
+  {
+   "section": "Produce",
+   "name": "Limes",
+   "qty": "3",
+   "price": "~$0.50 ea",
+   "est": 1.5,
+   "note": "Wednesday + Thursday."
+  },
+  {
+   "section": "Produce",
+   "name": "Lemon",
+   "qty": "1",
+   "price": "~$0.89",
+   "est": 0.89,
+   "note": "Friday salmon."
+  },
+  {
+   "section": "Pantry",
+   "name": "Black beans, 540 ml",
+   "qty": "1 can",
+   "price": "~$1.29",
+   "est": 1.29,
+   "note": "Thursday tacos."
+  },
+  {
+   "section": "Pantry",
+   "name": "Corn tortillas (100% corn, GF)",
+   "qty": "1 pack",
+   "price": "~$3.99",
+   "est": 3.99,
+   "note": "Thursday tacos; check the label says gluten-free."
+  },
+  {
+   "section": "Pantry",
+   "name": "Oil-packed sun-dried tomatoes",
+   "qty": "1 jar",
+   "price": "~$3.99",
+   "est": 3.99,
+   "note": "Monday Tuscan chicken."
+  },
+  {
+   "section": "Pantry",
+   "name": "Manzanilla green olives",
+   "qty": "1 jar",
+   "price": "~$2.99",
+   "est": 2.99,
+   "note": "Sunday picadillo (optional)."
+  },
+  {
+   "section": "Pantry",
+   "name": "Chicken broth, 900 ml (labelled gluten-free)",
+   "qty": "1 carton",
+   "price": "~$2.99",
+   "est": 2.99,
+   "note": "Monday, if not using white wine; must say GF."
+  },
+  {
+   "section": "Pantry",
+   "name": "Chili garlic sauce / sambal oelek",
+   "qty": "1 jar",
+   "price": "~$3.49",
+   "est": 3.49,
+   "note": "Wednesday Thai turkey; check the label for GF. Skip if you still have sambal."
+  },
+  {
+   "section": "Pantry",
+   "name": "Unsweetened almond milk, 1.89 L",
+   "qty": "1",
+   "price": "~$4.49",
+   "est": 4.49,
+   "note": "Weekly staple. Nothing comparable on sale this week (Walmart's Silk ad is the protein version)."
+  },
+  {
+   "section": "Pantry",
+   "name": "Frozen diced hash brown potatoes, ~1 kg",
+   "qty": "1 bag",
+   "price": "~$3.99",
+   "est": 3.99,
+   "note": "Weekly staple — breakfast hash; check the label is GF / no wheat coating. Nothing meaningfully cheaper on sale this week."
+  }
+ ],
+ "pantry": [
+  "Rice",
+  "GF tamari",
+  "Toasted sesame oil",
+  "Cornstarch",
+  "Honey",
+  "Brown sugar",
+  "Rice vinegar",
+  "Red wine vinegar",
+  "Sriracha (check GF)",
+  "Tomato paste",
+  "Garlic",
+  "Butter",
+  "Dry white wine (optional, Monday)",
+  "Sesame seeds",
+  "Italian seasoning (check GF)",
+  "Cumin, smoked paprika, coriander, bay leaves",
+  "Garlic powder, onion powder",
+  "Golden raisins (optional, Sunday)",
+  "Olive oil",
+  "Vegetable oil"
+ ]
+}
