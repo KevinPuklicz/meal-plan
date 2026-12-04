@@ -1,0 +1,58 @@
+[
+ {
+  "name": "Boneless skinless chicken breast",
+  "price": "$4.88/lb",
+  "store": "Zehrs",
+  "address": "555 Davenport Road, Waterloo",
+  "proof": "proofs/boneless-skinless-chicken-breast.jpg"
+ },
+ {
+  "name": "Lean ground beef",
+  "price": "$5.44/lb",
+  "store": "Sobeys",
+  "address": "640 Parkside Drive, Waterloo",
+  "proof": "proofs/lean-ground-beef.jpg"
+ },
+ {
+  "name": "Compliments raw Pacific white shrimp, 340 g (frozen)",
+  "price": "$6.00",
+  "store": "FreshCo",
+  "address": "425 University Ave. E, Waterloo",
+  "proof": "proofs/compliments-raw-pacific-white-shrimp-340.jpg"
+ },
+ {
+  "name": "Sirloin tip steak",
+  "price": "$6.99/lb",
+  "store": "Zehrs",
+  "address": "555 Davenport Road, Waterloo",
+  "proof": "proofs/sirloin-tip-steak.jpg"
+ },
+ {
+  "name": "Burnbrae Farms or Gray Ridge large eggs, 18 pk",
+  "price": "$4.44",
+  "store": "Sobeys",
+  "address": "640 Parkside Drive, Waterloo",
+  "proof": "proofs/burnbrae-farms-or-gray-ridge-large-eggs-.jpg"
+ },
+ {
+  "name": "Farmer's Market yellow onions, 3 lb bag",
+  "price": "$1.50",
+  "store": "Zehrs",
+  "address": "555 Davenport Road, Waterloo",
+  "proof": "proofs/farmer-s-market-yellow-onions-3-lb-bag.jpg"
+ },
+ {
+  "name": "Broccoli crowns",
+  "price": "$1.44",
+  "store": "Food Basics",
+  "address": "851 Fischer-Hallman Rd, Kitchener",
+  "proof": "proofs/broccoli-crowns.jpg"
+ },
+ {
+  "name": "McCain frozen hash browns, 800 g",
+  "price": "$2.00",
+  "store": "Zehrs",
+  "address": "555 Davenport Road, Waterloo",
+  "proof": "proofs/mccain-frozen-hash-browns-800-g.jpg"
+ }
+]

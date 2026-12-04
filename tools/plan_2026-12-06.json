@@ -1,0 +1,356 @@
+{
+ "week_of": "2026-12-06",
+ "flyer_dates": "Dec 3 – Dec 9",
+ "postal_code": "N2L3G1",
+ "shop_at": {
+  "name": "No Frills (Paul & Mallory's)",
+  "address": "24 Forwell Creek Rd, Waterloo"
+ },
+ "dinners": [
+  {
+   "day": "Sun Dec 6",
+   "name": "Spicy peanut tofu bowls",
+   "time": "40 min",
+   "site": "Pinch of Yum",
+   "url": "https://pinchofyum.com/spicy-peanut-tofu-bowls",
+   "note": "★ Favorite. Use GF tamari instead of soy sauce and check the sambal label. Halve the recipe: 1 block tofu, 1 broccoli crown, 1 red pepper, 3/4 cup rice."
+  },
+  {
+   "day": "Mon Dec 7",
+   "name": "Sheet pan chicken fajitas",
+   "time": "30 min",
+   "site": "Spend With Pennies",
+   "url": "https://www.spendwithpennies.com/sheet-pan-chicken-fajitas/",
+   "note": "Use 100% corn tortillas (check they're labelled GF) instead of flour tortillas, and make the homemade spice mix rather than a packet (check the chili powder label). Use ~3/4 lb chicken, 1 onion, 2 peppers. Top with avocado, cilantro and lime."
+  },
+  {
+   "day": "Tue Dec 8",
+   "name": "Mediterranean sautéed shrimp & zucchini",
+   "time": "22 min",
+   "site": "The Mediterranean Dish",
+   "url": "https://www.themediterraneandish.com/sauteed-shrimp-zucchini/",
+   "note": "GF as written. Halve it: the 340 g bag of shrimp (thaw Monday night), 1 zucchini, 1 pepper, 1/2 can chickpeas, ~3/4 cup of the cherry tomatoes, 1 lemon. Basil optional (parsley works). Serve over rice."
+  },
+  {
+   "day": "Wed Dec 9",
+   "name": "Korean ground beef bowls",
+   "time": "20 min",
+   "site": "Nourish and Fete",
+   "url": "https://www.nourish-and-fete.com/korean-ground-beef-bowls/",
+   "note": "Substitute GF tamari for the soy sauce. Make the full pound of beef — dinner for 2 plus 2 lunches. Serve over rice with sliced cucumber, green onions and sesame seeds; sauté bok choy on the side."
+  },
+  {
+   "day": "Thu Dec 10",
+   "name": "Steak & sweet potato skillet",
+   "time": "30 min",
+   "site": "Recipe Runner",
+   "url": "https://reciperunner.com/steak-and-sweet-potato-skillet/",
+   "note": "GF as written (homemade spice blend — check the chili powder label). Halve it: ~3/4 lb sirloin tip, 1/2 lb sweet potato, 1 pepper, 2 green onions, cilantro, 1 lime."
+  },
+  {
+   "day": "Fri Dec 11",
+   "name": "Baked cod with cherry tomatoes, fennel & capers",
+   "time": "35 min",
+   "site": "Skinnytaste",
+   "url": "https://www.skinnytaste.com/baked-cod/",
+   "note": "Use water or a GF-labelled broth for the 1/2 cup vegetable broth. Halve it: 2 cod fillets from the 400 g bag (thaw Thursday night), 1/2 onion, 1/2 fennel bulb (or more onion), the rest of the cherry tomatoes, 1 tbsp capers. Dried thyme is fine. Serve with roasted mini potatoes."
+  }
+ ],
+ "groceries": [
+  {
+   "section": "Proteins",
+   "name": "Boneless skinless chicken breast",
+   "qty": "~3/4 lb (2 small)",
+   "price": "$4.88/lb",
+   "est": 3.66,
+   "note": "Monday fajitas. Zehrs ad (family size, $10.76/kg); ask for the same per-lb price on No Frills boneless skinless breasts.",
+   "match": {
+    "flyer_id": 8252019,
+    "item_id": 1057662574
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "Lean ground beef",
+   "qty": "1 lb",
+   "price": "$5.44/lb",
+   "est": 5.44,
+   "note": "Wednesday Korean beef (dinner + lunches). Sobeys ad is family size ($11.99/kg); match is per lb on No Frills lean ground beef.",
+   "match": {
+    "flyer_id": 8253551,
+    "item_id": 1057922716
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "Compliments raw Pacific white shrimp, 340 g (frozen)",
+   "qty": "1 bag",
+   "price": "$6.00",
+   "est": 6.0,
+   "note": "Tuesday shrimp; thaw Monday night. FreshCo ad is Compliments brand; match depends on No Frills carrying a comparable 340 g bag (No Frills' own sale is Marina del Rey 300 g for $6.50).",
+   "match": {
+    "flyer_id": 8251262,
+    "item_id": 1057627451
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "Sirloin tip steak",
+   "qty": "~3/4 lb",
+   "price": "$6.99/lb",
+   "est": 5.24,
+   "note": "Thursday skillet. Zehrs ad (family size or cut to order); ask for the same per-lb price on No Frills sirloin tip.",
+   "match": {
+    "flyer_id": 8252019,
+    "item_id": 1057662595
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "SeaQuest cod fillets, 400 g (frozen)",
+   "qty": "1 bag",
+   "price": "$7.50",
+   "est": 7.5,
+   "note": "No Frills sale. Friday baked cod; thaw Thursday night."
+  },
+  {
+   "section": "Proteins",
+   "name": "Extra firm tofu, 350–454 g",
+   "qty": "1 block",
+   "price": "~$2.99",
+   "est": 2.99,
+   "note": "Sunday peanut tofu bowls."
+  },
+  {
+   "section": "Proteins",
+   "name": "Burnbrae Farms or Gray Ridge large eggs, 18 pk",
+   "qty": "1",
+   "price": "$4.44",
+   "est": 4.44,
+   "note": "Weekly staple — breakfast hash. Sobeys ad beats No Frills' own Gray Ridge 18-pk sale ($4.99); Gray Ridge is the brand No Frills carries.",
+   "match": {
+    "flyer_id": 8253551,
+    "item_id": 1057922726
+   }
+  },
+  {
+   "section": "Produce",
+   "name": "Farmer's Market yellow onions, 3 lb bag",
+   "qty": "1",
+   "price": "$1.50",
+   "est": 1.5,
+   "note": "Monday fajitas, Friday cod + breakfast hash. Zehrs ad; Farmer's Market is the Loblaw brand No Frills carries.",
+   "match": {
+    "flyer_id": 8252019,
+    "item_id": 1057662462
+   }
+  },
+  {
+   "section": "Produce",
+   "name": "Green or red peppers, pkg of 4",
+   "qty": "2 pkgs (8)",
+   "price": "$4.47",
+   "est": 8.94,
+   "note": "No Frills sale. Sun (1 red), Mon (2), Tue (1), Thu (1) + breakfast hash (2); get red where you can."
+  },
+  {
+   "section": "Produce",
+   "name": "Broccoli crowns",
+   "qty": "1 crown",
+   "price": "$1.44",
+   "est": 1.44,
+   "note": "Sunday tofu bowls. Food Basics ad vs No Frills' $2.49 for 227 g.",
+   "match": {
+    "flyer_id": 8251555,
+    "item_id": 1058569393
+   }
+  },
+  {
+   "section": "Produce",
+   "name": "Sweet potatoes",
+   "qty": "~1/2 lb (1 medium)",
+   "price": "$0.97/lb",
+   "est": 0.48,
+   "note": "No Frills sale. Thursday skillet."
+  },
+  {
+   "section": "Produce",
+   "name": "PC Mixiany cherry tomatoes, 340 g",
+   "qty": "1",
+   "price": "$4.99",
+   "est": 4.99,
+   "note": "No Frills sale. Tuesday shrimp + Friday cod."
+  },
+  {
+   "section": "Produce",
+   "name": "PC Little Gems mini potatoes",
+   "qty": "1 bag",
+   "price": "$2.97",
+   "est": 2.97,
+   "note": "No Frills sale. Friday side (roast at 400°F with the cod)."
+  },
+  {
+   "section": "Produce",
+   "name": "Avocados, pkg of 5",
+   "qty": "1",
+   "price": "$2.97",
+   "est": 2.97,
+   "note": "No Frills sale. Monday fajitas; extras for breakfasts."
+  },
+  {
+   "section": "Produce",
+   "name": "Baby bok choy",
+   "qty": "~1/2 lb",
+   "price": "$1.99/lb",
+   "est": 0.99,
+   "note": "No Frills sale. Wednesday side."
+  },
+  {
+   "section": "Produce",
+   "name": "Ginger root",
+   "qty": "small knob",
+   "price": "$1.99/lb",
+   "est": 0.3,
+   "note": "No Frills sale. Sunday peanut sauce."
+  },
+  {
+   "section": "Produce",
+   "name": "Zucchini",
+   "qty": "1 medium",
+   "price": "~$2.49/lb",
+   "est": 1.25,
+   "note": "Tuesday shrimp."
+  },
+  {
+   "section": "Produce",
+   "name": "Fennel bulb",
+   "qty": "1 small",
+   "price": "~$2.99",
+   "est": 2.99,
+   "note": "Friday cod (use half; skip and add more onion if you prefer)."
+  },
+  {
+   "section": "Produce",
+   "name": "English cucumber",
+   "qty": "1",
+   "price": "~$1.49",
+   "est": 1.49,
+   "note": "Wednesday bowl topping."
+  },
+  {
+   "section": "Produce",
+   "name": "Red onion",
+   "qty": "1",
+   "price": "~$0.79",
+   "est": 0.79,
+   "note": "Tuesday shrimp (half)."
+  },
+  {
+   "section": "Produce",
+   "name": "Cilantro",
+   "qty": "1 bunch",
+   "price": "~$1.29",
+   "est": 1.29,
+   "note": "Monday + Thursday."
+  },
+  {
+   "section": "Produce",
+   "name": "Green onions",
+   "qty": "1 bunch",
+   "price": "~$1.29",
+   "est": 1.29,
+   "note": "Wednesday + Thursday."
+  },
+  {
+   "section": "Produce",
+   "name": "Fresh parsley",
+   "qty": "1 bunch",
+   "price": "~$1.29",
+   "est": 1.29,
+   "note": "Tuesday (instead of basil) + Friday."
+  },
+  {
+   "section": "Produce",
+   "name": "Limes",
+   "qty": "2",
+   "price": "~$0.50 ea",
+   "est": 1.0,
+   "note": "Monday + Thursday."
+  },
+  {
+   "section": "Produce",
+   "name": "Lemons",
+   "qty": "2",
+   "price": "~$0.89 ea",
+   "est": 1.78,
+   "note": "Tuesday + Friday."
+  },
+  {
+   "section": "Pantry",
+   "name": "Corn tortillas (100% corn, GF)",
+   "qty": "1 pack",
+   "price": "~$3.99",
+   "est": 3.99,
+   "note": "Monday fajitas; check the label says gluten-free."
+  },
+  {
+   "section": "Pantry",
+   "name": "Chickpeas, 540 ml",
+   "qty": "1 can",
+   "price": "~$1.29",
+   "est": 1.29,
+   "note": "Tuesday shrimp (half the can)."
+  },
+  {
+   "section": "Pantry",
+   "name": "Capers",
+   "qty": "1 small jar",
+   "price": "~$2.99",
+   "est": 2.99,
+   "note": "Friday cod. Skip if you have some."
+  },
+  {
+   "section": "Pantry",
+   "name": "Unsweetened almond milk, 1.89 L",
+   "qty": "1",
+   "price": "~$4.49",
+   "est": 4.49,
+   "note": "Weekly staple. Nothing cheaper on sale this week (Food Basics' Earth's Own is $4.79 for 1.75 L)."
+  },
+  {
+   "section": "Pantry",
+   "name": "McCain frozen hash browns, 800 g",
+   "qty": "1 bag",
+   "price": "$2.00",
+   "est": 2.0,
+   "note": "Weekly staple — breakfast hash; check the label is GF / no wheat coating. Zehrs ad (McCain brand); match depends on No Frills carrying McCain hash browns — otherwise ~$3.99 for a 1 kg No Name bag.",
+   "match": {
+    "flyer_id": 8252019,
+    "item_id": 1057663032
+   }
+  }
+ ],
+ "pantry": [
+  "Rice",
+  "GF tamari",
+  "Peanut butter",
+  "Toasted sesame oil",
+  "Rice vinegar",
+  "Sambal oelek (check GF)",
+  "Honey",
+  "Brown sugar",
+  "Cornstarch",
+  "Garlic",
+  "Butter",
+  "Olive oil",
+  "Avocado or vegetable oil",
+  "Sesame seeds",
+  "Red pepper flakes",
+  "Ground ginger",
+  "Chili powder (check GF)",
+  "Cumin, smoked paprika, coriander, oregano",
+  "Garlic powder, onion powder",
+  "Dried thyme",
+  "GF-labelled broth (optional, Friday)"
+ ]
+}
