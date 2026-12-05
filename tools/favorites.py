@@ -3,6 +3,8 @@
     python3 tools/favorites.py add "<url>" [--by kevin|wife] [--date YYYY-MM-DD]
     python3 tools/favorites.py remove "<url>"
     python3 tools/favorites.py list
+    python3 tools/favorites.py block "<url>" [--by kevin|wife] [--date YYYY-MM-DD]   # "Not again"
+    python3 tools/favorites.py unblock "<url>"
 
 `add` looks the recipe up in past plan files (tools/plan_*.json) to fill in
 name/site/time/note, so only the URL from the favorite email is needed.
@@ -15,17 +17,18 @@ from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PATH = os.path.join(ROOT, "tools", "favorites.json")
+BLOCKED = os.path.join(ROOT, "tools", "blocked.json")
 
 
-def load():
+def load(path=PATH):
     try:
-        return json.load(open(PATH))
+        return json.load(open(path))
     except Exception:
         return []
 
 
-def save(favs):
-    json.dump(favs, open(PATH, "w"), indent=1, ensure_ascii=False)
+def save(favs, path=PATH):
+    json.dump(favs, open(path, "w"), indent=1, ensure_ascii=False)
 
 
 def norm(u):
@@ -48,6 +51,26 @@ def main(argv):
             print(f"{f.get('added','')}  {f['name']}  {f['url']}")
         return
     url = argv[2]
+    by = argv[argv.index("--by") + 1] if "--by" in argv else ""
+    when = argv[argv.index("--date") + 1] if "--date" in argv else date.today().isoformat()
+    if cmd == "block":
+        blocked = load(BLOCKED)
+        if any(norm(b["url"]) == norm(url) for b in blocked):
+            print("already blocked")
+            return
+        d = find_dinner(url) or {"name": url, "url": url}
+        blocked.append({"name": d["name"], "url": d["url"], "dish": d.get("dish", ""),
+                        "added": when, "by": by})
+        save(blocked, BLOCKED)
+        # a blocked meal can't also be a favorite
+        save([f for f in favs if norm(f["url"]) != norm(url)])
+        print(f"blocked: {d['name']} (dish: {d.get('dish') or '-'})")
+        return
+    if cmd == "unblock":
+        blocked = load(BLOCKED)
+        save([b for b in blocked if norm(b["url"]) != norm(url)], BLOCKED)
+        print(f"unblocked {len(blocked) - len(load(BLOCKED))}")
+        return
     if cmd == "remove":
         before = len(favs)
         favs = [f for f in favs if norm(f["url"]) != norm(url)]
@@ -58,8 +81,6 @@ def main(argv):
         if any(norm(f["url"]) == norm(url) for f in favs):
             print("already a favorite")
             return
-        by = argv[argv.index("--by") + 1] if "--by" in argv else ""
-        when = argv[argv.index("--date") + 1] if "--date" in argv else date.today().isoformat()
         d = find_dinner(url) or {"name": url, "url": url}
         favs.append({"name": d["name"], "url": d["url"], "site": d.get("site", ""),
                      "time": d.get("time", ""), "note": d.get("note", ""),

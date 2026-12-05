@@ -13,7 +13,10 @@
    "time": "25 min",
    "site": "Spend With Pennies",
    "url": "https://www.spendwithpennies.com/pan-seared-pork-chops/",
-   "note": "GF as written (recipe serves 2). Roast sweet potato wedges and 1 broccoli crown at 425°F while the chops cook."
+   "note": "GF as written (recipe serves 2). Roast sweet potato wedges and 1 broccoli crown at 425°F while the chops cook.",
+   "dish": "pork chops",
+   "protein": "pork",
+   "cuisine": "american"
   },
   {
    "day": "Mon Nov 9",
@@ -21,7 +24,10 @@
    "time": "15 min",
    "site": "Damn Delicious",
    "url": "https://damndelicious.net/2013/07/07/korean-beef-bowl/",
-   "note": "Use GF tamari instead of soy sauce. One 450 g pack of beef makes the full recipe (2 dinners + lunch leftovers). Serve over rice with the second broccoli crown."
+   "note": "Use GF tamari instead of soy sauce. One 450 g pack of beef makes the full recipe (2 dinners + lunch leftovers). Serve over rice with the second broccoli crown.",
+   "dish": "korean beef bowl",
+   "protein": "beef",
+   "cuisine": "korean"
   },
   {
    "day": "Tue Nov 10",
@@ -29,7 +35,10 @@
    "time": "15 min",
    "site": "Skinnytaste",
    "url": "https://www.skinnytaste.com/sweet-and-spicy-glazed-salmon/",
-   "note": "Tagged GF; check the sweet chili sauce and sriracha labels. Use ~3/4 lb salmon for 2. Serve with rice and garlicky sautéed bok choy."
+   "note": "Tagged GF; check the sweet chili sauce and sriracha labels. Use ~3/4 lb salmon for 2. Serve with rice and garlicky sautéed bok choy.",
+   "dish": "glazed salmon",
+   "protein": "salmon",
+   "cuisine": "asian"
   },
   {
    "day": "Wed Nov 11",
@@ -37,7 +46,10 @@
    "time": "45 min",
    "site": "Once Upon a Chef",
    "url": "https://www.onceuponachef.com/recipes/thai-minced-chicken-lettuce-cups.html",
-   "note": "Halve the recipe (454 g ground chicken). Use GF tamari for the soy sauce (the recipe's own GF note) and check the fish sauce label. Serve with rice. Thaw the fish tonight."
+   "note": "Halve the recipe (454 g ground chicken). Use GF tamari for the soy sauce (the recipe's own GF note) and check the fish sauce label. Serve with rice. Thaw the fish tonight.",
+   "dish": "chicken lettuce wraps",
+   "protein": "chicken",
+   "cuisine": "thai"
   },
   {
    "day": "Thu Nov 12",
@@ -45,7 +57,10 @@
    "time": "40 min",
    "site": "Iowa Girl Eats",
    "url": "https://iowagirleats.com/fish-tacos-with-avocado-sweet-corn-slaw/",
-   "note": "Halve the recipe. Use the 400 g white fish fillets instead of mahi mahi, green cabbage instead of purple, frozen corn, and GF-labelled corn tortillas. Check the garlic salt, chili powder and mayo labels."
+   "note": "Halve the recipe. Use the 400 g white fish fillets instead of mahi mahi, green cabbage instead of purple, frozen corn, and GF-labelled corn tortillas. Check the garlic salt, chili powder and mayo labels.",
+   "dish": "fish tacos",
+   "protein": "white fish",
+   "cuisine": "mexican"
   },
   {
    "day": "Fri Nov 13",
@@ -53,7 +68,10 @@
    "time": "30 min",
    "site": "Budget Bytes",
    "url": "https://www.budgetbytes.com/mushroom-and-spinach-pasta-with-ricotta/",
-   "note": "Use Rizopia GF rice pasta instead of bowtie pasta and save some pasta water. Full recipe uses both mushroom packs; use ~1/2 cup ricotta."
+   "note": "Use Rizopia GF rice pasta instead of bowtie pasta and save some pasta water. Full recipe uses both mushroom packs; use ~1/2 cup ricotta.",
+   "dish": "mushroom spinach pasta",
+   "protein": "vegetarian",
+   "cuisine": "italian"
   }
  ],
  "groceries": [

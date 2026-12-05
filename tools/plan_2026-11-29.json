@@ -13,7 +13,10 @@
    "time": "40 min",
    "site": "A Cozy Kitchen",
    "url": "https://www.acozykitchen.com/picadillo",
-   "note": "Naturally GF if you use water instead of the beef broth (or a GF-labelled broth). Use the 1 lb pack of lean beef (2/3 of the recipe: 2 small potatoes/1 russet, 1 pepper, 4 garlic cloves, 1/3 cup tomato paste) for dinner + 2 lunches. Olives and raisins optional; 2 eggs from the 18 pk. Serve over rice."
+   "note": "Naturally GF if you use water instead of the beef broth (or a GF-labelled broth). Use the 1 lb pack of lean beef (2/3 of the recipe: 2 small potatoes/1 russet, 1 pepper, 4 garlic cloves, 1/3 cup tomato paste) for dinner + 2 lunches. Olives and raisins optional; 2 eggs from the 18 pk. Serve over rice.",
+   "dish": "picadillo",
+   "protein": "beef",
+   "cuisine": "cuban"
   },
   {
    "day": "Mon Nov 30",
@@ -21,7 +24,10 @@
    "time": "30 min",
    "site": "Well Plated",
    "url": "https://www.wellplated.com/tuscan-chicken/",
-   "note": "No flour, GF as written; use dry white wine or the GF-labelled chicken broth, and check the Italian seasoning label. Halve it: 2 small breasts (~3/4 lb), 3 oz spinach, 1/4 cup each wine and half-and-half. Serve with rice or roasted mini potatoes."
+   "note": "No flour, GF as written; use dry white wine or the GF-labelled chicken broth, and check the Italian seasoning label. Halve it: 2 small breasts (~3/4 lb), 3 oz spinach, 1/4 cup each wine and half-and-half. Serve with rice or roasted mini potatoes.",
+   "dish": "tuscan chicken",
+   "protein": "chicken",
+   "cuisine": "italian"
   },
   {
    "day": "Tue Dec 1",
@@ -29,7 +35,10 @@
    "time": "20 min",
    "site": "Damn Delicious",
    "url": "https://damndelicious.net/2015/01/16/easy-shrimp-broccoli-stir-fry/",
-   "note": "Substitute GF tamari for the soy sauce and leave out the oyster sauce (usually contains wheat) — add 1 extra tbsp tamari + 1 tsp honey instead; check the sriracha label. Halve it: the 300 g bag of shrimp, ~12 oz broccoli. Serve over rice."
+   "note": "Substitute GF tamari for the soy sauce and leave out the oyster sauce (usually contains wheat) — add 1 extra tbsp tamari + 1 tsp honey instead; check the sriracha label. Halve it: the 300 g bag of shrimp, ~12 oz broccoli. Serve over rice.",
+   "dish": "shrimp stir-fry",
+   "protein": "shrimp",
+   "cuisine": "chinese"
   },
   {
    "day": "Wed Dec 2",
@@ -37,7 +46,10 @@
    "time": "20 min",
    "site": "Slender Kitchen",
    "url": "https://slenderkitchen.com/recipe/spicy-thai-basil-ground-turkey",
-   "note": "Substitute GF tamari for the soy sauce and check the chili garlic sauce label. Use the 450 g pack of turkey (about 3/4 of the recipe). Regular basil works if there's no Thai basil. Serve over rice with sautéed bok choy."
+   "note": "Substitute GF tamari for the soy sauce and check the chili garlic sauce label. Use the 450 g pack of turkey (about 3/4 of the recipe). Regular basil works if there's no Thai basil. Serve over rice with sautéed bok choy.",
+   "dish": "thai basil turkey",
+   "protein": "turkey",
+   "cuisine": "thai"
   },
   {
    "day": "Thu Dec 3",
@@ -45,7 +57,10 @@
    "time": "35 min",
    "site": "A Couple Cooks",
    "url": "https://www.acouplecooks.com/sweet-potato-black-bean-tacos",
-   "note": "Use corn tortillas (check they're 100% corn / GF — not flour). Halve the sweet potatoes (~1 lb); use the whole can of beans. Top with sliced avocado, red onion, cilantro and lime."
+   "note": "Use corn tortillas (check they're 100% corn / GF — not flour). Halve the sweet potatoes (~1 lb); use the whole can of beans. Top with sliced avocado, red onion, cilantro and lime.",
+   "dish": "sweet potato tacos",
+   "protein": "beans",
+   "cuisine": "mexican"
   },
   {
    "day": "Fri Dec 4",
@@ -53,7 +68,10 @@
    "time": "40 min",
    "site": "Buns In My Oven",
    "url": "https://www.bunsinmyoven.com/sheet-pan-salmon-with-green-beans-potatoes",
-   "note": "GF as written; check the Italian seasoning label. Halve it: ~3/4 lb salmon (thaw the coho Thursday night), 1 lb mini potatoes, 1/2 lb green beans, 3 tbsp garlic butter."
+   "note": "GF as written; check the Italian seasoning label. Halve it: ~3/4 lb salmon (thaw the coho Thursday night), 1 lb mini potatoes, 1/2 lb green beans, 3 tbsp garlic butter.",
+   "dish": "sheet pan salmon",
+   "protein": "salmon",
+   "cuisine": "american"
   }
  ],
  "groceries": [

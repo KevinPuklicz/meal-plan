@@ -13,7 +13,10 @@
    "time": "30 min",
    "site": "Two Peas & Their Pod",
    "url": "https://www.twopeasandtheirpod.com/?p=112343",
-   "note": "Use a GF-labelled beef broth and swap the Worcestershire for 2 tsp GF tamari (Canadian Lea & Perrins uses malt vinegar). Check the Italian seasoning and shredded cheese labels. Use 1 lb of the ground beef; full recipe = dinner + 2 lunches."
+   "note": "Use a GF-labelled beef broth and swap the Worcestershire for 2 tsp GF tamari (Canadian Lea & Perrins uses malt vinegar). Check the Italian seasoning and shredded cheese labels. Use 1 lb of the ground beef; full recipe = dinner + 2 lunches.",
+   "dish": "unstuffed pepper skillet",
+   "protein": "beef",
+   "cuisine": "american"
   },
   {
    "day": "Mon Nov 23",
@@ -21,7 +24,10 @@
    "time": "35 min",
    "site": "Kitchen Sanctuary",
    "url": "https://www.kitchensanctuary.com/chickpea-and-sweet-potato-curry/",
-   "note": "Naturally GF and vegetarian; check the curry powder label. Halve it: 1 large sweet potato, 1/2 of the 796 ml chickpeas, 1 can tomatoes, 1 can coconut milk (keep the rest for leftovers/lunch). Serve over rice."
+   "note": "Naturally GF and vegetarian; check the curry powder label. Halve it: 1 large sweet potato, 1/2 of the 796 ml chickpeas, 1 can tomatoes, 1 can coconut milk (keep the rest for leftovers/lunch). Serve over rice.",
+   "dish": "chickpea curry",
+   "protein": "beans",
+   "cuisine": "indian"
   },
   {
    "day": "Tue Nov 24",
@@ -29,7 +35,10 @@
    "time": "20 min",
    "site": "The Almond Eater",
    "url": "https://thealmondeater.com/coconut-curry-shrimp/",
-   "note": "Substitute GF tamari for the soy sauce (the recipe's own GF swap) and check the red curry paste label (Thai Kitchen is GF). Use the 300 g shrimp (~2/3 recipe) and 1/2 yellow onion instead of the shallot. Serve over rice with lime."
+   "note": "Substitute GF tamari for the soy sauce (the recipe's own GF swap) and check the red curry paste label (Thai Kitchen is GF). Use the 300 g shrimp (~2/3 recipe) and 1/2 yellow onion instead of the shallot. Serve over rice with lime.",
+   "dish": "coconut curry shrimp",
+   "protein": "shrimp",
+   "cuisine": "thai"
   },
   {
    "day": "Wed Nov 25",
@@ -37,7 +46,10 @@
    "time": "40 min",
    "site": "Damn Delicious",
    "url": "https://damndelicious.net/2015/09/13/one-pan-roasted-chicken-with-fall-vegetables/",
-   "note": "GF as written (check the balsamic label). Halve it: 4 bone-in thighs, ~1/2 lb each squash, mini potatoes, carrots and Brussels sprouts. About 10 min prep + 25–30 min roast at 400°F + 2 min broil."
+   "note": "GF as written (check the balsamic label). Halve it: 4 bone-in thighs, ~1/2 lb each squash, mini potatoes, carrots and Brussels sprouts. About 10 min prep + 25–30 min roast at 400°F + 2 min broil.",
+   "dish": "roast chicken & vegetables",
+   "protein": "chicken",
+   "cuisine": "american"
   },
   {
    "day": "Thu Nov 26",
@@ -45,7 +57,10 @@
    "time": "25 min",
    "site": "Skinnytaste",
    "url": "https://www.skinnytaste.com/beef-and-cabbage-stir-fry/",
-   "note": "Substitute GF tamari for the soy and dark soy sauces, use GF hoisin/oyster sauce or replace both with 1 tsp honey + 1 extra tsp tamari, and use water instead of broth. Halve it (1/2 lb beef). Green cabbage works in place of napa. Serve over rice."
+   "note": "Substitute GF tamari for the soy and dark soy sauces, use GF hoisin/oyster sauce or replace both with 1 tsp honey + 1 extra tsp tamari, and use water instead of broth. Halve it (1/2 lb beef). Green cabbage works in place of napa. Serve over rice.",
+   "dish": "beef cabbage stir-fry",
+   "protein": "beef",
+   "cuisine": "chinese"
   },
   {
    "day": "Fri Nov 27",
@@ -53,7 +68,10 @@
    "time": "30 min",
    "site": "Primavera Kitchen",
    "url": "https://www.primaverakitchen.com/maple-mustard-salmon/",
-   "note": "Naturally GF; check the Dijon label. Use 2 fillets (~3/4 lb) and halve the glaze; dried thyme is fine. Roast the rest of the mini potatoes and the broccoli alongside at 400°F."
+   "note": "Naturally GF; check the Dijon label. Use 2 fillets (~3/4 lb) and halve the glaze; dried thyme is fine. Roast the rest of the mini potatoes and the broccoli alongside at 400°F.",
+   "dish": "glazed salmon",
+   "protein": "salmon",
+   "cuisine": "american"
   }
  ],
  "groceries": [

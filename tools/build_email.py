@@ -61,9 +61,12 @@ def main(plan_path):
             mt = (f"mailto:{FAV_TO}?subject=" + quote(f"Favorite: {d['name']}") +
                   "&body=" + quote(f"{d['url']}\n\n(Just hit send. Next week's plan will add this to your favorites.)"))
             star = f"<a href='{e(mt)}' style='color:#b8860b;font-size:13px;text-decoration:none'>☆ Favorite</a>"
+        nt = (f"mailto:{FAV_TO}?subject=" + quote(f"Not again: {d['name']}") +
+              "&body=" + quote(f"{d['url']}\n\n(Just hit send. This dish won't be planned again.)"))
+        star += f" · <a href='{e(nt)}' style='color:#a33;font-size:13px;text-decoration:none'>✕ Not again</a>"
         o.append(f"<p style='margin:0 0 10px'><b>{e(d['day'])}</b> — <a href='{e(d['url'])}' style='color:{GREEN};font-weight:bold'>{e(d['name'])}</a> "
                  f"<span style='color:{MUTED}'>({e(d['site'])}, {e(d['time'])})</span> · {star}<br><span style='color:{MUTED};font-size:14px'>{e(d['note'])}</span></p>")
-    o.append(f"<p style='margin:4px 0 0;font-size:12px;color:{MUTED}'>Tap ☆ Favorite on any dinner you loved and hit send — favorites come back every few weeks. "
+    o.append(f"<p style='margin:4px 0 0;font-size:12px;color:{MUTED}'>Tap ☆ Favorite on any dinner you loved, or ✕ Not again on one you didn't, and hit send. Favorites come back about once a month. "
              f"<a href='{SITE}/favorites.html' style='color:{GREEN}'>See all favorites</a></p>")
 
     o.append(f"<h2 style='font-size:18px;color:{GREEN};margin:20px 0 8px'>Price matches ({len(matches)})</h2>"

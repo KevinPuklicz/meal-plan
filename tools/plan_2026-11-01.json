@@ -13,7 +13,10 @@
    "time": "35 min",
    "site": "Laughing Spatula",
    "url": "https://laughingspatula.com/honey-garlic-roasted-chicken-thighs-with-sweet-potatoes/",
-   "note": "GF recipe (check your Dijon label). Add broccoli to the pan for the last 15 min."
+   "note": "GF recipe (check your Dijon label). Add broccoli to the pan for the last 15 min.",
+   "dish": "honey garlic chicken thighs",
+   "protein": "chicken",
+   "cuisine": "american"
   },
   {
    "day": "Mon Nov 2",
@@ -21,7 +24,10 @@
    "time": "30 min",
    "site": "Eat With Clarity",
    "url": "https://eatwithclarity.com/ground-beef-taco-bowls/",
-   "note": "Use homemade taco spice (cumin, chili powder, paprika, oregano) instead of the packet the recipe names."
+   "note": "Use homemade taco spice (cumin, chili powder, paprika, oregano) instead of the packet the recipe names.",
+   "dish": "beef taco bowl",
+   "protein": "beef",
+   "cuisine": "mexican"
   },
   {
    "day": "Tue Nov 3",
@@ -29,7 +35,10 @@
    "time": "20 min",
    "site": "I Wash You Dry",
    "url": "https://iwashyoudry.com/lemon-garlic-pan-seared-salmon/",
-   "note": "Serve with roasted mini potatoes (half the bag) and garlicky spinach."
+   "note": "Serve with roasted mini potatoes (half the bag) and garlicky spinach.",
+   "dish": "pan-seared salmon",
+   "protein": "salmon",
+   "cuisine": "american"
   },
   {
    "day": "Wed Nov 4",
@@ -37,7 +46,10 @@
    "time": "30 min",
    "site": "Well Plated",
    "url": "https://www.wellplated.com/shrimp-and-broccoli-stir-fry/",
-   "note": "Use GF tamari instead of soy sauce (the recipe's own GF swap). Uses one 340 g bag of shrimp plus 1 broccoli crown; serve over rice."
+   "note": "Use GF tamari instead of soy sauce (the recipe's own GF swap). Uses one 340 g bag of shrimp plus 1 broccoli crown; serve over rice.",
+   "dish": "shrimp stir-fry",
+   "protein": "shrimp",
+   "cuisine": "chinese"
   },
   {
    "day": "Thu Nov 5",
@@ -45,7 +57,10 @@
    "time": "40 min",
    "site": "Easy and Delish",
    "url": "https://easyanddelish.com/coconut-chicken-curry",
-   "note": "Makes 10 servings, so use ~1/4 with chicken breast + 1 can coconut milk; use a GF-labelled broth and check the curry powder. Add spinach. Thaw the pork tonight."
+   "note": "Makes 10 servings, so use ~1/4 with chicken breast + 1 can coconut milk; use a GF-labelled broth and check the curry powder. Add spinach. Thaw the pork tonight.",
+   "dish": "chicken curry",
+   "protein": "chicken",
+   "cuisine": "indian"
   },
   {
    "day": "Fri Nov 6",
@@ -53,7 +68,10 @@
    "time": "30 min",
    "site": "Cup of Yum",
    "url": "https://cupofyum.com/recipes/herb-garlic-pork-tenderloin-60080",
-   "note": "Use the rest of the mini potatoes; broccoli instead of Brussels sprouts. Check the Italian seasoning label."
+   "note": "Use the rest of the mini potatoes; broccoli instead of Brussels sprouts. Check the Italian seasoning label.",
+   "dish": "pork tenderloin",
+   "protein": "pork",
+   "cuisine": "american"
   }
  ],
  "groceries": [

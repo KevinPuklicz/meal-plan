@@ -13,7 +13,10 @@
    "time": "40 min",
    "site": "Pinch of Yum",
    "url": "https://pinchofyum.com/spicy-peanut-tofu-bowls",
-   "note": "★ Favorite. Use GF tamari instead of soy sauce and check the sambal label. Halve the recipe: 1 block tofu, 1 broccoli crown, 1 red pepper, 3/4 cup rice."
+   "note": "★ Favorite. Use GF tamari instead of soy sauce and check the sambal label. Halve the recipe: 1 block tofu, 1 broccoli crown, 1 red pepper, 3/4 cup rice.",
+   "dish": "peanut tofu bowl",
+   "protein": "tofu",
+   "cuisine": "thai"
   },
   {
    "day": "Mon Dec 7",
@@ -21,7 +24,10 @@
    "time": "30 min",
    "site": "Spend With Pennies",
    "url": "https://www.spendwithpennies.com/sheet-pan-chicken-fajitas/",
-   "note": "Use 100% corn tortillas (check they're labelled GF) instead of flour tortillas, and make the homemade spice mix rather than a packet (check the chili powder label). Use ~3/4 lb chicken, 1 onion, 2 peppers. Top with avocado, cilantro and lime."
+   "note": "Use 100% corn tortillas (check they're labelled GF) instead of flour tortillas, and make the homemade spice mix rather than a packet (check the chili powder label). Use ~3/4 lb chicken, 1 onion, 2 peppers. Top with avocado, cilantro and lime.",
+   "dish": "chicken fajitas",
+   "protein": "chicken",
+   "cuisine": "mexican"
   },
   {
    "day": "Tue Dec 8",
@@ -29,7 +35,10 @@
    "time": "22 min",
    "site": "The Mediterranean Dish",
    "url": "https://www.themediterraneandish.com/sauteed-shrimp-zucchini/",
-   "note": "GF as written. Halve it: the 340 g bag of shrimp (thaw Monday night), 1 zucchini, 1 pepper, 1/2 can chickpeas, ~3/4 cup of the cherry tomatoes, 1 lemon. Basil optional (parsley works). Serve over rice."
+   "note": "GF as written. Halve it: the 340 g bag of shrimp (thaw Monday night), 1 zucchini, 1 pepper, 1/2 can chickpeas, ~3/4 cup of the cherry tomatoes, 1 lemon. Basil optional (parsley works). Serve over rice.",
+   "dish": "shrimp & zucchini",
+   "protein": "shrimp",
+   "cuisine": "mediterranean"
   },
   {
    "day": "Wed Dec 9",
@@ -37,7 +46,10 @@
    "time": "20 min",
    "site": "Nourish and Fete",
    "url": "https://www.nourish-and-fete.com/korean-ground-beef-bowls/",
-   "note": "Substitute GF tamari for the soy sauce. Make the full pound of beef — dinner for 2 plus 2 lunches. Serve over rice with sliced cucumber, green onions and sesame seeds; sauté bok choy on the side."
+   "note": "Substitute GF tamari for the soy sauce. Make the full pound of beef — dinner for 2 plus 2 lunches. Serve over rice with sliced cucumber, green onions and sesame seeds; sauté bok choy on the side.",
+   "dish": "korean beef bowl",
+   "protein": "beef",
+   "cuisine": "korean"
   },
   {
    "day": "Thu Dec 10",
@@ -45,7 +57,10 @@
    "time": "30 min",
    "site": "Recipe Runner",
    "url": "https://reciperunner.com/steak-and-sweet-potato-skillet/",
-   "note": "GF as written (homemade spice blend — check the chili powder label). Halve it: ~3/4 lb sirloin tip, 1/2 lb sweet potato, 1 pepper, 2 green onions, cilantro, 1 lime."
+   "note": "GF as written (homemade spice blend — check the chili powder label). Halve it: ~3/4 lb sirloin tip, 1/2 lb sweet potato, 1 pepper, 2 green onions, cilantro, 1 lime.",
+   "dish": "beef & sweet potato skillet",
+   "protein": "beef",
+   "cuisine": "american"
   },
   {
    "day": "Fri Dec 11",
@@ -53,7 +68,10 @@
    "time": "35 min",
    "site": "Skinnytaste",
    "url": "https://www.skinnytaste.com/baked-cod/",
-   "note": "Use water or a GF-labelled broth for the 1/2 cup vegetable broth. Halve it: 2 cod fillets from the 400 g bag (thaw Thursday night), 1/2 onion, 1/2 fennel bulb (or more onion), the rest of the cherry tomatoes, 1 tbsp capers. Dried thyme is fine. Serve with roasted mini potatoes."
+   "note": "Use water or a GF-labelled broth for the 1/2 cup vegetable broth. Halve it: 2 cod fillets from the 400 g bag (thaw Thursday night), 1/2 onion, 1/2 fennel bulb (or more onion), the rest of the cherry tomatoes, 1 tbsp capers. Dried thyme is fine. Serve with roasted mini potatoes.",
+   "dish": "baked cod",
+   "protein": "white fish",
+   "cuisine": "mediterranean"
   }
  ],
  "groceries": [

@@ -13,7 +13,10 @@
    "time": "30 min",
    "site": "Recipe Runner",
    "url": "https://reciperunner.com/southwest-ground-beef-and-sweet-potato-skillet/",
-   "note": "GF as written (no broth or seasoning packets). Check the chili powder, canned green chile and shredded cheddar labels. Recipe serves 4: dinner + 2 lunches."
+   "note": "GF as written (no broth or seasoning packets). Check the chili powder, canned green chile and shredded cheddar labels. Recipe serves 4: dinner + 2 lunches.",
+   "dish": "beef & sweet potato skillet",
+   "protein": "beef",
+   "cuisine": "mexican"
   },
   {
    "day": "Mon Nov 16",
@@ -21,7 +24,10 @@
    "time": "25 min",
    "site": "Jessica Gavin",
    "url": "https://www.jessicagavin.com/honey-garlic-shrimp/",
-   "note": "Use GF tamari instead of soy sauce (the recipe's own GF note). Use the 340 g bag (~3/4 of the recipe). Serve over rice with steamed broccoli."
+   "note": "Use GF tamari instead of soy sauce (the recipe's own GF note). Use the 340 g bag (~3/4 of the recipe). Serve over rice with steamed broccoli.",
+   "dish": "honey garlic shrimp",
+   "protein": "shrimp",
+   "cuisine": "american"
   },
   {
    "day": "Tue Nov 17",
@@ -29,7 +35,10 @@
    "time": "35 min",
    "site": "Feelgood Foodie",
    "url": "https://feelgoodfoodie.net/recipe/keema-curry-ground-beef-and-peas/",
-   "note": "Use the 454 g ground chicken instead of ground beef. Serve with rice, not naan. Check the curry powder label. Full recipe = dinner + 2 lunches."
+   "note": "Use the 454 g ground chicken instead of ground beef. Serve with rice, not naan. Check the curry powder label. Full recipe = dinner + 2 lunches.",
+   "dish": "keema curry",
+   "protein": "beef",
+   "cuisine": "indian"
   },
   {
    "day": "Wed Nov 18",
@@ -37,7 +46,10 @@
    "time": "40 min",
    "site": "Pinch of Yum",
    "url": "https://pinchofyum.com/spicy-peanut-tofu-bowls",
-   "note": "Use GF tamari instead of soy sauce and check the sambal label. Halve the recipe: 1 block tofu, 1 broccoli bunch, 1 red pepper, 3/4 cup rice."
+   "note": "Use GF tamari instead of soy sauce and check the sambal label. Halve the recipe: 1 block tofu, 1 broccoli bunch, 1 red pepper, 3/4 cup rice.",
+   "dish": "peanut tofu bowl",
+   "protein": "tofu",
+   "cuisine": "thai"
   },
   {
    "day": "Thu Nov 19",
@@ -45,7 +57,10 @@
    "time": "35 min",
    "site": "Laughing Spatula",
    "url": "https://laughingspatula.com/sheet-pan-fajitas/",
-   "note": "GF as written; serve in GF-labelled corn tortillas with avocado, lime and cilantro. Check the chili powder label. 1 lb chicken makes 2 dinners + leftovers. Thaw the fish tonight."
+   "note": "GF as written; serve in GF-labelled corn tortillas with avocado, lime and cilantro. Check the chili powder label. 1 lb chicken makes 2 dinners + leftovers. Thaw the fish tonight.",
+   "dish": "chicken fajitas",
+   "protein": "chicken",
+   "cuisine": "mexican"
   },
   {
    "day": "Fri Nov 20",
@@ -53,7 +68,10 @@
    "time": "40 min",
    "site": "Downshiftology",
    "url": "https://downshiftology.com/recipes/greek-baked-cod/",
-   "note": "Naturally GF. Halve the recipe, using the 400 g bag of white fish fillets. Check the marinated artichoke label. Serve with the leftover rice or a green salad."
+   "note": "Naturally GF. Halve the recipe, using the 400 g bag of white fish fillets. Check the marinated artichoke label. Serve with the leftover rice or a green salad.",
+   "dish": "baked cod",
+   "protein": "white fish",
+   "cuisine": "mediterranean"
   }
  ],
  "groceries": [
