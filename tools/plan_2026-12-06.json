@@ -9,106 +9,82 @@
  "dinners": [
   {
    "day": "Sun Dec 6",
-   "name": "Spicy peanut tofu bowls",
-   "time": "40 min",
-   "site": "Pinch of Yum",
-   "url": "https://pinchofyum.com/spicy-peanut-tofu-bowls",
-   "note": "★ Favorite. Use GF tamari instead of soy sauce and check the sambal label. Halve the recipe: 1 block tofu, 1 broccoli crown, 1 red pepper, 3/4 cup rice.",
-   "dish": "peanut tofu bowl",
-   "protein": "tofu",
-   "cuisine": "thai"
+   "name": "Easy chicken shawarma salad bowls",
+   "time": "25 min",
+   "site": "Averie Cooks",
+   "url": "https://www.averiecooks.com/easy-chicken-shawarma-salad-bowls/",
+   "note": "Naturally GF (plain spices, no packaged mix). Halve it: ~3/4 lb chicken, 1/2 can chickpeas, ~1 cup cherry tomatoes, 1/2 cucumber, a little red onion and parsley; garlic-lemon yogurt sauce.",
+   "dish": "chicken shawarma bowl",
+   "protein": "chicken",
+   "cuisine": "middle eastern"
   },
   {
    "day": "Mon Dec 7",
-   "name": "Sheet pan chicken fajitas",
-   "time": "30 min",
-   "site": "Spend With Pennies",
-   "url": "https://www.spendwithpennies.com/sheet-pan-chicken-fajitas/",
-   "note": "Use 100% corn tortillas (check they're labelled GF) instead of flour tortillas, and make the homemade spice mix rather than a packet (check the chili powder label). Use ~3/4 lb chicken, 1 onion, 2 peppers. Top with avocado, cilantro and lime.",
-   "dish": "chicken fajitas",
-   "protein": "chicken",
-   "cuisine": "mexican"
+   "name": "Gyudon (Japanese beef rice bowl)",
+   "time": "20 min",
+   "site": "Just One Cookbook",
+   "url": "https://www.justonecookbook.com/gyudon",
+   "note": "Substitute GF tamari for the soy sauce. Use the page's mirin swap (sake or water + 2 tsp sugar) unless your mirin is labelled GF, and use water or homemade kombu dashi — check any dashi powder label for wheat. Recipe serves 2: slice ~3/4 lb sirloin tip paper-thin (freeze 20 min first), 1/2 onion, green onion.",
+   "dish": "gyudon beef rice bowl",
+   "protein": "beef",
+   "cuisine": "japanese"
   },
   {
    "day": "Tue Dec 8",
-   "name": "Mediterranean sautéed shrimp & zucchini",
-   "time": "22 min",
-   "site": "The Mediterranean Dish",
-   "url": "https://www.themediterraneandish.com/sauteed-shrimp-zucchini/",
-   "note": "GF as written. Halve it: the 340 g bag of shrimp (thaw Monday night), 1 zucchini, 1 pepper, 1/2 can chickpeas, ~3/4 cup of the cherry tomatoes, 1 lemon. Basil optional (parsley works). Serve over rice.",
-   "dish": "shrimp & zucchini",
+   "name": "Cajun shrimp and rice skillet",
+   "time": "30 min",
+   "site": "Creme De La Crumb",
+   "url": "https://www.lecremedelacrumb.com/cajun-shrimp-and-rice-skillet",
+   "note": "Use a GF-labelled chicken broth (check the label); the Cajun seasoning is homemade from plain spices. Halve it: 2/3 cup rice, 1 1/3 cups broth, the bag of shrimp (thaw Monday night), 2 Tbsp butter.",
+   "dish": "cajun shrimp & rice skillet",
    "protein": "shrimp",
-   "cuisine": "mediterranean"
+   "cuisine": "cajun"
   },
   {
    "day": "Wed Dec 9",
-   "name": "Korean ground beef bowls",
-   "time": "20 min",
-   "site": "Nourish and Fete",
-   "url": "https://www.nourish-and-fete.com/korean-ground-beef-bowls/",
-   "note": "Substitute GF tamari for the soy sauce. Make the full pound of beef — dinner for 2 plus 2 lunches. Serve over rice with sliced cucumber, green onions and sesame seeds; sauté bok choy on the side.",
-   "dish": "korean beef bowl",
-   "protein": "beef",
-   "cuisine": "korean"
+   "name": "Greek turkey meatballs with tzatziki",
+   "time": "40 min",
+   "site": "Real Food with Sarah",
+   "url": "https://www.realfoodwithsarah.com/easy-greek-turkey-meatballs/",
+   "note": "Substitute GF breadcrumbs (or 1/4 cup almond flour) for the panko. Make the full 450 g pack — dinner for 2 plus lunches. Serve with the cucumber, tomatoes and rice or a salad.",
+   "dish": "greek turkey meatballs",
+   "protein": "turkey",
+   "cuisine": "greek"
   },
   {
    "day": "Thu Dec 10",
-   "name": "Steak & sweet potato skillet",
-   "time": "30 min",
-   "site": "Recipe Runner",
-   "url": "https://reciperunner.com/steak-and-sweet-potato-skillet/",
-   "note": "GF as written (homemade spice blend — check the chili powder label). Halve it: ~3/4 lb sirloin tip, 1/2 lb sweet potato, 1 pepper, 2 green onions, cilantro, 1 lime.",
-   "dish": "beef & sweet potato skillet",
-   "protein": "beef",
-   "cuisine": "american"
+   "name": "Vietnamese lemongrass tofu",
+   "time": "20 min",
+   "site": "My Plantiful Cooking",
+   "url": "https://www.myplantifulcooking.com/lemongrass-tofu/",
+   "note": "Use GF tamari for the soy sauce (skip the vegan fish sauce unless labelled GF). Serves ~2-3 as written: 1 block tofu, 2 shallots, 2 stalks lemongrass (or paste). Serve over rice with sautéed baby bok choy and green onions.",
+   "dish": "lemongrass tofu",
+   "protein": "tofu",
+   "cuisine": "vietnamese"
   },
   {
    "day": "Fri Dec 11",
-   "name": "Baked cod with cherry tomatoes, fennel & capers",
-   "time": "35 min",
-   "site": "Skinnytaste",
-   "url": "https://www.skinnytaste.com/baked-cod/",
-   "note": "Use water or a GF-labelled broth for the 1/2 cup vegetable broth. Halve it: 2 cod fillets from the 400 g bag (thaw Thursday night), 1/2 onion, 1/2 fennel bulb (or more onion), the rest of the cherry tomatoes, 1 tbsp capers. Dried thyme is fine. Serve with roasted mini potatoes.",
-   "dish": "baked cod",
-   "protein": "white fish",
-   "cuisine": "mediterranean"
+   "name": "Black beans and rice",
+   "time": "30 min",
+   "site": "A Couple Cooks",
+   "url": "https://www.acouplecooks.com/black-beans-and-rice/",
+   "note": "GF as written. Halve it: 1 can black beans, 1/2 cup dry rice, 1/2 onion, 1/2 green pepper, 3 garlic cloves, cumin, oregano, lime and cilantro. Top with a fried egg if you want more protein.",
+   "dish": "black beans & rice",
+   "protein": "beans",
+   "cuisine": "cuban"
   }
  ],
  "groceries": [
   {
    "section": "Proteins",
    "name": "Boneless skinless chicken breast",
-   "qty": "~3/4 lb (2 small)",
+   "qty": "~1 lb",
    "price": "$4.88/lb",
-   "est": 3.66,
-   "note": "Monday fajitas. Zehrs ad (family size, $10.76/kg); ask for the same per-lb price on No Frills boneless skinless breasts.",
+   "est": 4.88,
+   "note": "Sunday shawarma (~3/4 lb) + a little extra for lunch. Zehrs ad (family size, $10.76/kg); ask for the same per-lb price on No Frills boneless skinless breasts.",
    "match": {
     "flyer_id": 8252019,
     "item_id": 1057662574
-   }
-  },
-  {
-   "section": "Proteins",
-   "name": "Lean ground beef",
-   "qty": "1 lb",
-   "price": "$5.44/lb",
-   "est": 5.44,
-   "note": "Wednesday Korean beef (dinner + lunches). Sobeys ad is family size ($11.99/kg); match is per lb on No Frills lean ground beef.",
-   "match": {
-    "flyer_id": 8253551,
-    "item_id": 1057922716
-   }
-  },
-  {
-   "section": "Proteins",
-   "name": "Compliments raw Pacific white shrimp, 340 g (frozen)",
-   "qty": "1 bag",
-   "price": "$6.00",
-   "est": 6.0,
-   "note": "Tuesday shrimp; thaw Monday night. FreshCo ad is Compliments brand; match depends on No Frills carrying a comparable 340 g bag (No Frills' own sale is Marina del Rey 300 g for $6.50).",
-   "match": {
-    "flyer_id": 8251262,
-    "item_id": 1057627451
    }
   },
   {
@@ -117,7 +93,7 @@
    "qty": "~3/4 lb",
    "price": "$6.99/lb",
    "est": 5.24,
-   "note": "Thursday skillet. Zehrs ad (family size or cut to order); ask for the same per-lb price on No Frills sirloin tip.",
+   "note": "Monday gyudon. Zehrs ad (family size or cut to order); ask for the same per-lb price on No Frills sirloin tip.",
    "match": {
     "flyer_id": 8252019,
     "item_id": 1057662595
@@ -125,27 +101,39 @@
   },
   {
    "section": "Proteins",
-   "name": "SeaQuest cod fillets, 400 g (frozen)",
+   "name": "Compliments raw Pacific white shrimp, 340 g (frozen)",
    "qty": "1 bag",
-   "price": "$7.50",
-   "est": 7.5,
-   "note": "No Frills sale. Friday baked cod; thaw Thursday night."
+   "price": "$6.00",
+   "est": 6.0,
+   "note": "Tuesday Cajun shrimp; thaw Monday night. FreshCo ad is Compliments brand; match depends on No Frills carrying a comparable 340 g bag (No Frills' own sale is Marina del Rey 300 g for $6.50).",
+   "match": {
+    "flyer_id": 8251262,
+    "item_id": 1057627451
+   }
   },
   {
    "section": "Proteins",
-   "name": "Extra firm tofu, 350–454 g",
+   "name": "Extra-lean ground turkey, 450 g",
+   "qty": "1 pack",
+   "price": "~$7.49",
+   "est": 7.49,
+   "note": "Wednesday meatballs (dinner + lunches). Farm Boy's Hayter's 450 g is $6.99 — not matched (Hayter's brand, small saving)."
+  },
+  {
+   "section": "Proteins",
+   "name": "Extra-firm tofu, 350–454 g",
    "qty": "1 block",
-   "price": "~$2.99",
-   "est": 2.99,
-   "note": "Sunday peanut tofu bowls."
+   "price": "~$3.29",
+   "est": 3.29,
+   "note": "Thursday lemongrass tofu."
   },
   {
    "section": "Proteins",
-   "name": "Burnbrae Farms or Gray Ridge large eggs, 18 pk",
-   "qty": "1",
+   "name": "Gray Ridge large eggs, 18 pack",
+   "qty": "1 pack",
    "price": "$4.44",
    "est": 4.44,
-   "note": "Weekly staple — breakfast hash. Sobeys ad beats No Frills' own Gray Ridge 18-pk sale ($4.99); Gray Ridge is the brand No Frills carries.",
+   "note": "Weekly staple — breakfast hash (+1 egg for Wednesday's meatballs). Sobeys has the Burnbrae/Gray Ridge 18-pack at $4.44 vs $4.99 at No Frills; cheaper than a dozen this week.",
    "match": {
     "flyer_id": 8253551,
     "item_id": 1057922726
@@ -154,10 +142,10 @@
   {
    "section": "Produce",
    "name": "Farmer's Market yellow onions, 3 lb bag",
-   "qty": "1",
+   "qty": "1 bag",
    "price": "$1.50",
    "est": 1.5,
-   "note": "Monday fajitas, Friday cod + breakfast hash. Zehrs ad; Farmer's Market is the Loblaw brand No Frills carries.",
+   "note": "Gyudon, black beans + breakfast hash. Zehrs ad is Farmer's Market brand, which No Frills also carries.",
    "match": {
     "flyer_id": 8252019,
     "item_id": 1057662462
@@ -165,31 +153,31 @@
   },
   {
    "section": "Produce",
-   "name": "Green or red peppers, pkg of 4",
-   "qty": "2 pkgs (8)",
-   "price": "$4.47",
-   "est": 8.94,
-   "note": "No Frills sale. Sun (1 red), Mon (2), Tue (1), Thu (1) + breakfast hash (2); get red where you can."
+   "name": "Red onion",
+   "qty": "1",
+   "price": "~$0.80",
+   "est": 0.8,
+   "note": "Shawarma bowls and meatballs."
   },
   {
    "section": "Produce",
-   "name": "Broccoli crowns",
-   "qty": "1 crown",
+   "name": "Green or red peppers, pkg of 4",
+   "qty": "1 pkg",
+   "price": "$4.47",
+   "est": 4.47,
+   "note": "No Frills sale. 1 green for Friday's black beans + breakfast hash (2 peppers)."
+  },
+  {
+   "section": "Produce",
+   "name": "English (seedless) cucumber",
+   "qty": "1",
    "price": "$1.44",
    "est": 1.44,
-   "note": "Sunday tofu bowls. Food Basics ad vs No Frills' $2.49 for 227 g.",
+   "note": "Shawarma bowls + tzatziki. Walmart ad, each.",
    "match": {
-    "flyer_id": 8251555,
-    "item_id": 1058569393
+    "flyer_id": 8249527,
+    "item_id": 1058585677
    }
-  },
-  {
-   "section": "Produce",
-   "name": "Sweet potatoes",
-   "qty": "~1/2 lb (1 medium)",
-   "price": "$0.97/lb",
-   "est": 0.48,
-   "note": "No Frills sale. Thursday skillet."
   },
   {
    "section": "Produce",
@@ -197,79 +185,47 @@
    "qty": "1",
    "price": "$4.99",
    "est": 4.99,
-   "note": "No Frills sale. Tuesday shrimp + Friday cod."
+   "note": "No Frills sale. Shawarma bowls; leftovers with the meatballs."
   },
   {
    "section": "Produce",
-   "name": "PC Little Gems mini potatoes",
+   "name": "Farmer's Market lemons, 2 lb bag",
    "qty": "1 bag",
-   "price": "$2.97",
-   "est": 2.97,
-   "note": "No Frills sale. Friday side (roast at 400°F with the cod)."
+   "price": "$4.99",
+   "est": 4.99,
+   "note": "No Frills sale. Shawarma chicken + sauce, meatballs and tzatziki."
   },
   {
    "section": "Produce",
-   "name": "Avocados, pkg of 5",
+   "name": "Lime",
    "qty": "1",
-   "price": "$2.97",
-   "est": 2.97,
-   "note": "No Frills sale. Monday fajitas; extras for breakfasts."
+   "price": "~$0.50",
+   "est": 0.5,
+   "note": "Friday black beans."
   },
   {
    "section": "Produce",
    "name": "Baby bok choy",
-   "qty": "~1/2 lb",
+   "qty": "~1 lb",
    "price": "$1.99/lb",
-   "est": 0.99,
-   "note": "No Frills sale. Wednesday side."
+   "est": 1.99,
+   "note": "No Frills sale. Thursday side with the tofu."
   },
   {
    "section": "Produce",
-   "name": "Ginger root",
-   "qty": "small knob",
-   "price": "$1.99/lb",
-   "est": 0.3,
-   "note": "No Frills sale. Sunday peanut sauce."
-  },
-  {
-   "section": "Produce",
-   "name": "Zucchini",
-   "qty": "1 medium",
-   "price": "~$2.49/lb",
-   "est": 1.25,
-   "note": "Tuesday shrimp."
-  },
-  {
-   "section": "Produce",
-   "name": "Fennel bulb",
-   "qty": "1 small",
+   "name": "Lemongrass",
+   "qty": "2 stalks (or 1 tube paste)",
    "price": "~$2.99",
    "est": 2.99,
-   "note": "Friday cod (use half; skip and add more onion if you prefer)."
+   "note": "Thursday tofu."
   },
   {
    "section": "Produce",
-   "name": "English cucumber",
-   "qty": "1",
+   "name": "Shallots",
+   "qty": "2",
    "price": "~$1.49",
    "est": 1.49,
-   "note": "Wednesday bowl topping."
-  },
-  {
-   "section": "Produce",
-   "name": "Red onion",
-   "qty": "1",
-   "price": "~$0.79",
-   "est": 0.79,
-   "note": "Tuesday shrimp (half)."
-  },
-  {
-   "section": "Produce",
-   "name": "Cilantro",
-   "qty": "1 bunch",
-   "price": "~$1.29",
-   "est": 1.29,
-   "note": "Monday + Thursday."
+   "note": "Thursday tofu (or use 1/2 red onion)."
   },
   {
    "section": "Produce",
@@ -277,63 +233,79 @@
    "qty": "1 bunch",
    "price": "~$1.29",
    "est": 1.29,
-   "note": "Wednesday + Thursday."
+   "note": "Gyudon + tofu garnish."
   },
   {
    "section": "Produce",
    "name": "Fresh parsley",
    "qty": "1 bunch",
-   "price": "~$1.29",
-   "est": 1.29,
-   "note": "Tuesday (instead of basil) + Friday."
+   "price": "~$1.49",
+   "est": 1.49,
+   "note": "Shawarma bowls + meatballs."
   },
   {
    "section": "Produce",
-   "name": "Limes",
-   "qty": "2",
-   "price": "~$0.50 ea",
-   "est": 1.0,
-   "note": "Monday + Thursday."
+   "name": "Fresh dill",
+   "qty": "1 bunch",
+   "price": "~$1.99",
+   "est": 1.99,
+   "note": "Meatballs + tzatziki."
   },
   {
    "section": "Produce",
-   "name": "Lemons",
-   "qty": "2",
-   "price": "~$0.89 ea",
-   "est": 1.78,
-   "note": "Tuesday + Friday."
-  },
-  {
-   "section": "Pantry",
-   "name": "Corn tortillas (100% corn, GF)",
-   "qty": "1 pack",
-   "price": "~$3.99",
-   "est": 3.99,
-   "note": "Monday fajitas; check the label says gluten-free."
-  },
-  {
-   "section": "Pantry",
-   "name": "Chickpeas, 540 ml",
-   "qty": "1 can",
+   "name": "Cilantro",
+   "qty": "1 bunch",
    "price": "~$1.29",
    "est": 1.29,
-   "note": "Tuesday shrimp (half the can)."
+   "note": "Friday black beans."
   },
   {
    "section": "Pantry",
-   "name": "Capers",
-   "qty": "1 small jar",
+   "name": "Plain Greek yogurt, 750 g",
+   "qty": "1 tub",
+   "price": "~$5.49",
+   "est": 5.49,
+   "note": "Shawarma yogurt sauce + tzatziki."
+  },
+  {
+   "section": "Pantry",
+   "name": "Crumbled feta, 200 g",
+   "qty": "1",
+   "price": "~$5.49",
+   "est": 5.49,
+   "note": "Wednesday meatballs; the rest for salads."
+  },
+  {
+   "section": "Pantry",
+   "name": "Chickpeas, 540 mL can",
+   "qty": "1",
+   "price": "~$1.29",
+   "est": 1.29,
+   "note": "Sunday shawarma bowls (use half; rest for lunches)."
+  },
+  {
+   "section": "Pantry",
+   "name": "Black beans, 540 mL can",
+   "qty": "1",
+   "price": "~$1.29",
+   "est": 1.29,
+   "note": "Friday black beans and rice."
+  },
+  {
+   "section": "Pantry",
+   "name": "Chicken broth, GF-labelled, 900 mL",
+   "qty": "1",
    "price": "~$2.99",
    "est": 2.99,
-   "note": "Friday cod. Skip if you have some."
+   "note": "Tuesday Cajun shrimp — check the label says gluten-free."
   },
   {
    "section": "Pantry",
-   "name": "Unsweetened almond milk, 1.89 L",
-   "qty": "1",
+   "name": "Gluten-free breadcrumbs",
+   "qty": "1 box",
    "price": "~$4.49",
    "est": 4.49,
-   "note": "Weekly staple. Nothing cheaper on sale this week (Food Basics' Earth's Own is $4.79 for 1.75 L)."
+   "note": "Wednesday meatballs (or use almond flour if you have it)."
   },
   {
    "section": "Pantry",
@@ -341,34 +313,35 @@
    "qty": "1 bag",
    "price": "$2.00",
    "est": 2.0,
-   "note": "Weekly staple — breakfast hash; check the label is GF / no wheat coating. Zehrs ad (McCain brand); match depends on No Frills carrying McCain hash browns — otherwise ~$3.99 for a 1 kg No Name bag.",
+   "note": "Weekly staple — breakfast hash; check the label is GF / no wheat coating. Zehrs ad is McCain brand; match depends on No Frills carrying McCain hash browns.",
    "match": {
     "flyer_id": 8252019,
     "item_id": 1057663032
    }
+  },
+  {
+   "section": "Pantry",
+   "name": "Unsweetened almond milk, 1.89 L",
+   "qty": "1",
+   "price": "~$4.99",
+   "est": 4.99,
+   "note": "Weekly staple. Not on sale at a matchable store in a comparable size this week."
   }
  ],
  "pantry": [
-  "Rice",
+  "Rice (long-grain + short-grain or jasmine)",
   "GF tamari",
-  "Peanut butter",
-  "Toasted sesame oil",
-  "Rice vinegar",
-  "Sambal oelek (check GF)",
-  "Honey",
-  "Brown sugar",
-  "Cornstarch",
-  "Garlic",
+  "Sake or dry sherry (optional, gyudon)",
+  "Mirin labelled GF (optional — or sugar)",
+  "Kombu/bonito for dashi, or water",
+  "Sugar",
   "Butter",
   "Olive oil",
   "Avocado or vegetable oil",
-  "Sesame seeds",
+  "Garlic",
+  "Cumin, smoked paprika, turmeric, coriander, oregano",
+  "Paprika, cayenne, garlic powder, onion powder (Cajun mix)",
   "Red pepper flakes",
-  "Ground ginger",
-  "Chili powder (check GF)",
-  "Cumin, smoked paprika, coriander, oregano",
-  "Garlic powder, onion powder",
-  "Dried thyme",
-  "GF-labelled broth (optional, Friday)"
+  "Salt & pepper"
  ]
 }
