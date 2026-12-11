@@ -1,0 +1,301 @@
+{
+ "week_of": "2026-12-13",
+ "flyer_dates": "Dec 10 – Dec 16",
+ "postal_code": "N2L3G1",
+ "shop_at": {
+  "name": "No Frills (Paul & Mallory's)",
+  "address": "24 Forwell Creek Rd, Waterloo"
+ },
+ "dinners": [
+  {
+   "day": "Sun Dec 13",
+   "name": "Easy chicken souvlaki with Greek yogurt sauce",
+   "time": "27 min + 15 min marinate",
+   "site": "Healthy Fitness Meals",
+   "url": "https://healthyfitnessmeals.com/easy-chicken-souvlaki/",
+   "note": "Naturally GF — serve over rice or with GF pita (regular pita isn't GF). Halve it: ~3/4 lb chicken, 3/4 cup yogurt sauce; dried dill is fine. Make the full batch of yogurt sauce — leftovers go with Monday's kofta.",
+   "dish": "chicken souvlaki",
+   "protein": "chicken",
+   "cuisine": "greek"
+  },
+  {
+   "day": "Mon Dec 14",
+   "name": "Sheet pan beef kofta",
+   "time": "40 min",
+   "site": "The Mediterranean Dish",
+   "url": "https://www.themediterraneandish.com/sheet-pan-beef-kofta/",
+   "note": "Substitute a slice of GF bread (or 1/4 cup GF breadcrumbs) for the bread in the meat. Serve with rice, cucumber-tomato salad and Sunday's leftover yogurt sauce instead of pita. Halve it: ~3/4 lb ground beef, 1/2 onion, 1 cup parsley.",
+   "dish": "beef kofta",
+   "protein": "beef",
+   "cuisine": "middle eastern"
+  },
+  {
+   "day": "Tue Dec 15",
+   "name": "Easy turkey chili",
+   "time": "45 min",
+   "site": "The Endless Meal",
+   "url": "https://www.theendlessmeal.com/easy-turkey-chili/",
+   "note": "Naturally GF — check the chili powder label for wheat fillers. Use the whole 450 g turkey pack (about 2/3 of the recipe): 1 onion, 1 red pepper, 1 celery stalk, 1 can whole tomatoes, 1 can kidney beans. Leftovers make lunches.",
+   "dish": "turkey chili",
+   "protein": "turkey",
+   "cuisine": "american"
+  },
+  {
+   "day": "Wed Dec 16",
+   "name": "Spicy peanut tofu bowls",
+   "time": "40 min",
+   "site": "Pinch of Yum",
+   "url": "https://pinchofyum.com/spicy-peanut-tofu-bowls",
+   "note": "★ Favorite. Use GF tamari instead of soy sauce and check the sambal label. Halve the recipe: 1 block tofu, 1 broccoli crown, 1 red pepper, 3/4 cup rice.",
+   "dish": "peanut tofu bowl",
+   "protein": "tofu",
+   "cuisine": "thai"
+  },
+  {
+   "day": "Thu Dec 17",
+   "name": "Coconut fish curry",
+   "time": "25 min",
+   "site": "Spice Cravings",
+   "url": "https://spicecravings.com/fish-coconut-curry",
+   "note": "Naturally GF; check the garam masala label. Use the stovetop method (no Instant Pot needed) and the 400 g bag of cod — thaw it in the fridge Wednesday night. Halve the spices; use the whole can of coconut milk for extra sauce. Serve with basmati rice.",
+   "dish": "fish curry",
+   "protein": "white fish",
+   "cuisine": "indian"
+  },
+  {
+   "day": "Fri Dec 18",
+   "name": "Shakshuka",
+   "time": "35 min",
+   "site": "Feel Good Foodie",
+   "url": "https://feelgoodfoodie.net/recipe/shakshuka",
+   "note": "Naturally GF — skip the crusty bread or use GF bread. Halve it: 1/2 onion, 1 red pepper, 4 eggs; use half a 796 mL can of tomatoes in place of the diced tomatoes + tomato sauce (the rest freezes).",
+   "dish": "shakshuka",
+   "protein": "eggs",
+   "cuisine": "north african"
+  }
+ ],
+ "groceries": [
+  {
+   "section": "Proteins",
+   "name": "Boneless skinless chicken breast",
+   "qty": "~1 lb",
+   "price": "$4.44/lb",
+   "est": 4.44,
+   "note": "Sunday souvlaki (~3/4 lb) + a little extra. No Frills sale ($9.79/kg) is the best price this week."
+  },
+  {
+   "section": "Proteins",
+   "name": "Regular ground beef",
+   "qty": "~3/4 lb",
+   "price": "$4.99/lb",
+   "est": 3.74,
+   "note": "Monday kofta. Sobeys ad is family size ($11.00/kg); ask for the same per-lb price on No Frills regular ground beef.",
+   "match": {
+    "flyer_id": 8263439,
+    "item_id": 1059477973
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "Hayter's Farm fresh minced turkey, 450 g",
+   "qty": "1 pack",
+   "price": "$6.99",
+   "est": 6.99,
+   "note": "Tuesday chili. Sobeys ad is Hayter's Farm brand; match depends on No Frills carrying Hayter's (otherwise No Frills' PC Blue Menu 454 g is on sale for $9.00).",
+   "match": {
+    "flyer_id": 8263439,
+    "item_id": 1059478282
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "Extra-firm tofu, 350–454 g",
+   "qty": "1 block",
+   "price": "~$3.49",
+   "est": 3.49,
+   "note": "Wednesday peanut tofu bowls."
+  },
+  {
+   "section": "Proteins",
+   "name": "SeaQuest cod fillets, 400 g (frozen)",
+   "qty": "1 bag",
+   "price": "$7.50",
+   "est": 7.5,
+   "note": "Thursday fish curry — thaw Wednesday night. No Frills sale (tilapia, sole or pollock also work)."
+  },
+  {
+   "section": "Proteins",
+   "name": "Gray Ridge large white eggs, 18 pack",
+   "qty": "1",
+   "price": "$4.99",
+   "est": 4.99,
+   "note": "Weekly staple — breakfast hash; the 18-pack is on sale at No Frills (cheaper than any dozen in the flyers) and also covers Friday's shakshuka (4 eggs)."
+  },
+  {
+   "section": "Produce",
+   "name": "Red or green peppers, pkg of 4",
+   "qty": "2",
+   "price": "$4.97",
+   "est": 9.94,
+   "note": "Red for chili, tofu bowls and shakshuka; green/other for the fish curry; + breakfast hash (2). No Frills sale."
+  },
+  {
+   "section": "Produce",
+   "name": "Yellow onions, 3 lb bag",
+   "qty": "1",
+   "price": "$0.97",
+   "est": 0.97,
+   "note": "Kofta, chili, curry, shakshuka + breakfast hash. No Frills PC Optimum member price."
+  },
+  {
+   "section": "Produce",
+   "name": "Broccoli crowns",
+   "qty": "~1 lb",
+   "price": "$1.88/lb",
+   "est": 1.88,
+   "note": "Wednesday tofu bowls. Farm Boy ad ($4.14/kg) vs No Frills $2.47.",
+   "match": {
+    "flyer_id": 8260369,
+    "item_id": 1059246209
+   }
+  },
+  {
+   "section": "Produce",
+   "name": "English cucumber",
+   "qty": "1",
+   "price": "$1.49",
+   "est": 1.49,
+   "note": "Souvlaki yogurt sauce + salad with the kofta. No Frills sale."
+  },
+  {
+   "section": "Produce",
+   "name": "Cherry tomatoes, 340 g",
+   "qty": "1",
+   "price": "$4.99",
+   "est": 4.99,
+   "note": "Souvlaki and kofta salads."
+  },
+  {
+   "section": "Produce",
+   "name": "Celery stalks",
+   "qty": "1",
+   "price": "$2.44",
+   "est": 2.44,
+   "note": "Tuesday chili (1–2 ribs). Walmart ad is its Your Fresh Market brand; generic celery, so the match should go through.",
+   "match": {
+    "flyer_id": 8257393,
+    "item_id": 1058698980
+   }
+  },
+  {
+   "section": "Produce",
+   "name": "Fresh parsley",
+   "qty": "1 bunch",
+   "price": "~$1.29",
+   "est": 1.29,
+   "note": "Kofta + souvlaki."
+  },
+  {
+   "section": "Produce",
+   "name": "Fresh cilantro",
+   "qty": "1 bunch",
+   "price": "~$1.29",
+   "est": 1.29,
+   "note": "Fish curry + shakshuka."
+  },
+  {
+   "section": "Produce",
+   "name": "Lemons",
+   "qty": "2",
+   "price": "~$0.79 ea",
+   "est": 1.58,
+   "note": "Souvlaki marinade + yogurt sauce."
+  },
+  {
+   "section": "Produce",
+   "name": "Limes",
+   "qty": "2",
+   "price": "~$0.50 ea",
+   "est": 1.0,
+   "note": "Fish curry + tofu bowls."
+  },
+  {
+   "section": "Pantry",
+   "name": "Grace coconut milk, 400 mL",
+   "qty": "1",
+   "price": "$1.47",
+   "est": 1.47,
+   "note": "Thursday fish curry. Walmart ad is Grace brand; match depends on No Frills carrying Grace coconut milk (Zehrs has Aroy-D for $2.00).",
+   "match": {
+    "flyer_id": 8257393,
+    "item_id": 1058820545
+   }
+  },
+  {
+   "section": "Pantry",
+   "name": "Unico tomatoes, 796 mL",
+   "qty": "2",
+   "price": "$1.50",
+   "est": 3.0,
+   "note": "Whole tomatoes for Tuesday chili; diced/crushed for Friday shakshuka. No Frills sale."
+  },
+  {
+   "section": "Pantry",
+   "name": "Unico red kidney beans, 540 mL",
+   "qty": "1",
+   "price": "$1.50",
+   "est": 1.5,
+   "note": "Tuesday chili. No Frills sale."
+  },
+  {
+   "section": "Pantry",
+   "name": "Plain Greek yogurt, 500–750 g",
+   "qty": "1",
+   "price": "~$4.49",
+   "est": 4.49,
+   "note": "Souvlaki yogurt sauce (leftovers with the kofta)."
+  },
+  {
+   "section": "Pantry",
+   "name": "McCain frozen hash browns / specialty potatoes, 454–800 g",
+   "qty": "1 bag",
+   "price": "$3.00",
+   "est": 3.0,
+   "note": "Weekly staple — breakfast hash; check the label is GF / no wheat coating. Zehrs ad is McCain brand; match depends on No Frills carrying McCain hash browns.",
+   "match": {
+    "flyer_id": 8260435,
+    "item_id": 1059077026
+   }
+  },
+  {
+   "section": "Pantry",
+   "name": "Unsweetened almond milk, 1.89 L",
+   "qty": "1",
+   "price": "~$4.99",
+   "est": 4.99,
+   "note": "Weekly staple. Not on sale at a matchable store this week."
+  }
+ ],
+ "pantry": [
+  "Rice (basmati + jasmine)",
+  "GF tamari",
+  "Sambal oelek or chili garlic sauce (check GF)",
+  "Natural peanut butter",
+  "Toasted sesame oil",
+  "Rice vinegar",
+  "Honey",
+  "Brown sugar",
+  "GF bread or GF breadcrumbs (kofta)",
+  "Olive oil",
+  "Garlic",
+  "Fresh ginger",
+  "Red wine vinegar",
+  "Chili powder (check GF)",
+  "Cumin, coriander, turmeric, paprika, cayenne",
+  "Garam masala (check GF)",
+  "Allspice, cardamom, nutmeg, sumac (optional)",
+  "Dried oregano & dill",
+  "Mustard seeds (optional)",
+  "Salt & pepper"
+ ]
+}

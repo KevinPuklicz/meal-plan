@@ -1,0 +1,44 @@
+[
+ {
+  "name": "Regular ground beef",
+  "price": "$4.99/lb",
+  "store": "Sobeys",
+  "address": "640 Parkside Drive, Waterloo",
+  "proof": "proofs/regular-ground-beef.jpg"
+ },
+ {
+  "name": "Hayter's Farm fresh minced turkey, 450 g",
+  "price": "$6.99",
+  "store": "Sobeys",
+  "address": "640 Parkside Drive, Waterloo",
+  "proof": "proofs/hayter-s-farm-fresh-minced-turkey-450-g.jpg"
+ },
+ {
+  "name": "Broccoli crowns",
+  "price": "$1.88/lb",
+  "store": "Farm Boy",
+  "address": "417 King Street North, Waterloo",
+  "proof": "proofs/broccoli-crowns.jpg"
+ },
+ {
+  "name": "Celery stalks",
+  "price": "$2.44",
+  "store": "Walmart",
+  "address": "70 Bridgeport Road East, Waterloo",
+  "proof": "proofs/celery-stalks.jpg"
+ },
+ {
+  "name": "Grace coconut milk, 400 mL",
+  "price": "$1.47",
+  "store": "Walmart",
+  "address": "70 Bridgeport Road East, Waterloo",
+  "proof": "proofs/grace-coconut-milk-400-ml.jpg"
+ },
+ {
+  "name": "McCain frozen hash browns / specialty potatoes, 454\u2013800 g",
+  "price": "$3.00",
+  "store": "Zehrs",
+  "address": "555 Davenport Road, Waterloo",
+  "proof": "proofs/mccain-frozen-hash-browns-specialty-pota.jpg"
+ }
+]
