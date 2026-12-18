@@ -1,0 +1,380 @@
+{
+ "week_of": "2026-12-20",
+ "flyer_dates": "Dec 17 – Dec 24",
+ "postal_code": "N2L3G1",
+ "shop_at": {
+  "name": "No Frills (Paul & Mallory's)",
+  "address": "24 Forwell Creek Rd, Waterloo"
+ },
+ "dinners": [
+  {
+   "day": "Sun Dec 20",
+   "name": "Kung pao chicken",
+   "time": "25 min + 10 min marinate",
+   "site": "Jessica Gavin",
+   "url": "https://www.jessicagavin.com/kung-pao-chicken/",
+   "note": "Substitute GF tamari for the soy sauce (the recipe's own GF swap). Halve it: ~3/4 lb chicken breast, 1/2 onion, 1/2 red + 1/2 green pepper, 4 dried chilies (or 1/2 tsp chili flakes). Serve with jasmine rice.",
+   "dish": "kung pao chicken",
+   "protein": "chicken",
+   "cuisine": "chinese"
+  },
+  {
+   "day": "Mon Dec 21",
+   "name": "Quick & easy red lentil dahl",
+   "time": "30 min",
+   "site": "Nora Cooks",
+   "url": "https://www.noracooks.com/red-lentil-dahl/",
+   "note": "Naturally GF — use a GF-labelled vegetable broth and check the garam masala; skip the naan (serve over basmati rice). Make half (3/4 cup lentils, 1 can coconut milk is fine) — leftovers make two lunches.",
+   "dish": "red lentil dal",
+   "protein": "beans",
+   "cuisine": "indian"
+  },
+  {
+   "day": "Tue Dec 22",
+   "name": "Tajín shrimp tacos",
+   "time": "35 min",
+   "site": "Budget Bytes",
+   "url": "https://www.budgetbytes.com/tajin-shrimp-tacos/",
+   "note": "Use 100% corn tortillas (check the label). Check that your Tajín is labelled GF — or season the shrimp with chili powder, salt and lime zest instead. Halve it: ~6 oz shrimp (half the 300 g bag; the rest keeps frozen), 6 tortillas, 1/4 green cabbage (on sale; stands in for red).",
+   "dish": "shrimp tacos",
+   "protein": "shrimp",
+   "cuisine": "mexican"
+  },
+  {
+   "day": "Wed Dec 23",
+   "name": "Teriyaki tofu and broccoli",
+   "time": "30 min",
+   "site": "Dishing Out Health",
+   "url": "https://dishingouthealth.com/teriyaki-tofu-and-broccoli/",
+   "note": "Substitute GF tamari for the soy sauce, and use a GF-labelled hoisin (most contain wheat) or leave it out and add 1 extra tbsp honey. Halve the sauce but cook the whole 454 g block of tofu; 1 broccoli crown. Serve with rice.",
+   "dish": "teriyaki tofu",
+   "protein": "tofu",
+   "cuisine": "japanese"
+  },
+  {
+   "day": "Thu Dec 24",
+   "name": "Skillet turkey burgers",
+   "time": "30 min",
+   "site": "Once Upon a Chef",
+   "url": "https://www.onceuponachef.com/recipes/skillet-turkey-burgers.html",
+   "note": "Substitute GF breadcrumbs for the Italian breadcrumbs (add a pinch of dried Italian herbs), GF buns (or lettuce wraps), and GF Worcestershire (Canadian Lea & Perrins uses malt vinegar) or 2 tsp GF tamari. Make 4 patties from the 450 g pack (freeze 2) with ~1/3 cup ricotta. Side: roasted sweet potato wedges + sliced avocado.",
+   "dish": "turkey burgers",
+   "protein": "turkey",
+   "cuisine": "american"
+  },
+  {
+   "day": "Fri Dec 25",
+   "name": "Mushroom frittata with feta",
+   "time": "30 min",
+   "site": "The Real Food Dietitians",
+   "url": "https://therealfooddietitians.com/mushroom-medley-frittata/",
+   "note": "Naturally GF — an easy Christmas Day dinner. Full recipe (8 eggs) serves 2 generously with leftovers for Boxing Day breakfast; use yellow onion in place of red, almond milk works for the milk, and dot in any leftover ricotta.",
+   "dish": "mushroom frittata",
+   "protein": "eggs",
+   "cuisine": "italian"
+  }
+ ],
+ "groceries": [
+  {
+   "section": "Proteins",
+   "name": "Boneless skinless chicken breast",
+   "qty": "~3/4 lb",
+   "price": "~$7.99/lb",
+   "est": 5.99,
+   "note": "Sunday kung pao. No comparable boneless skinless chicken deal in the flyers this week."
+  },
+  {
+   "section": "Proteins",
+   "name": "SeaQuest raw Pacific white shrimp 16–20/lb, 300 g (frozen)",
+   "qty": "1 bag",
+   "price": "$6.50",
+   "est": 6.5,
+   "note": "Tuesday tacos (half the bag; rest stays frozen). No Frills sale."
+  },
+  {
+   "section": "Proteins",
+   "name": "Rooster tofu (extra-firm), 454 g",
+   "qty": "1",
+   "price": "$2.50",
+   "est": 2.5,
+   "note": "Wednesday teriyaki tofu. No Frills sale."
+  },
+  {
+   "section": "Proteins",
+   "name": "Lean ground turkey, ~450 g",
+   "qty": "1 pack",
+   "price": "~$7.49",
+   "est": 7.49,
+   "note": "Thursday burgers — no turkey deal in any flyer this week."
+  },
+  {
+   "section": "Proteins",
+   "name": "Large eggs, dozen",
+   "qty": "2",
+   "price": "$2.98",
+   "est": 5.96,
+   "note": "Weekly staple — breakfast hash (1 dozen) + Friday frittata (8 eggs). Food Basics ad is its Selection store brand; match depends on No Frills accepting it against no name large eggs.",
+   "match": {
+    "flyer_id": 8264203,
+    "item_id": 1059700141
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "Saputo feta, 125–200 g",
+   "qty": "1",
+   "price": "$5.50",
+   "est": 5.5,
+   "note": "Friday frittata. No Frills sale."
+  },
+  {
+   "section": "Proteins",
+   "name": "PC ricotta, 454 g",
+   "qty": "1",
+   "price": "$5.50",
+   "est": 5.5,
+   "note": "Thursday turkey burgers (~1/3 cup); leftovers go in the frittata. No Frills sale."
+  },
+  {
+   "section": "Produce",
+   "name": "Green or red peppers, pkg of 4",
+   "qty": "1",
+   "price": "$4.99",
+   "est": 4.99,
+   "note": "Sunday kung pao (1/2 red + 1/2 green) + breakfast hash (2). No Frills sale."
+  },
+  {
+   "section": "Produce",
+   "name": "Farmer's Market yellow onions, 3 lb bag",
+   "qty": "1",
+   "price": "$1.50",
+   "est": 1.5,
+   "note": "Kung pao, dahl, frittata + breakfast hash. Zehrs ad is the same Farmer's Market brand No Frills sells.",
+   "match": {
+    "flyer_id": 8277743,
+    "item_id": 1061033864
+   }
+  },
+  {
+   "section": "Produce",
+   "name": "Broccoli crowns",
+   "qty": "1",
+   "price": "$0.99",
+   "est": 0.99,
+   "note": "Wednesday teriyaki tofu. Food Basics ad ($0.99 each) vs No Frills $2.49.",
+   "match": {
+    "flyer_id": 8264203,
+    "item_id": 1059700166
+   }
+  },
+  {
+   "section": "Produce",
+   "name": "Sweet potatoes",
+   "qty": "~1.5 lb",
+   "price": "$0.97/lb",
+   "est": 1.46,
+   "note": "Thursday wedges with the burgers. No Frills sale."
+  },
+  {
+   "section": "Produce",
+   "name": "Green cabbage",
+   "qty": "1 small head (~2 lb)",
+   "price": "$0.49/lb",
+   "est": 0.98,
+   "note": "Tuesday taco slaw. No Frills sale."
+  },
+  {
+   "section": "Produce",
+   "name": "Avocados, pkg of 5",
+   "qty": "1",
+   "price": "$3.99",
+   "est": 3.99,
+   "note": "Taco avocado dressing + burger topping. No Frills sale."
+  },
+  {
+   "section": "Produce",
+   "name": "Baby spinach, 312 g",
+   "qty": "1",
+   "price": "$5.00",
+   "est": 5.0,
+   "note": "Dahl (2 cups) + frittata (3 cups). FreshCo ad is its Compliments brand; match depends on No Frills accepting it against PC/no name 312 g.",
+   "match": {
+    "flyer_id": 8269142,
+    "item_id": 1060413342
+   }
+  },
+  {
+   "section": "Produce",
+   "name": "PC white or cremini mushrooms, 227 g",
+   "qty": "1",
+   "price": "$2.49",
+   "est": 2.49,
+   "note": "Friday frittata. No Frills sale."
+  },
+  {
+   "section": "Produce",
+   "name": "Fresh ginger",
+   "qty": "small knob (~1/4 lb)",
+   "price": "$1.99/lb",
+   "est": 0.5,
+   "note": "Kung pao + dahl. No Frills sale."
+  },
+  {
+   "section": "Produce",
+   "name": "Garlic",
+   "qty": "1 head",
+   "price": "~$0.99",
+   "est": 0.99,
+   "note": "Most dinners."
+  },
+  {
+   "section": "Produce",
+   "name": "Green onions",
+   "qty": "1 bunch",
+   "price": "~$1.29",
+   "est": 1.29,
+   "note": "Kung pao + teriyaki tofu."
+  },
+  {
+   "section": "Produce",
+   "name": "Fresh cilantro",
+   "qty": "1 bunch",
+   "price": "~$1.29",
+   "est": 1.29,
+   "note": "Taco dressing + dahl garnish."
+  },
+  {
+   "section": "Produce",
+   "name": "Limes",
+   "qty": "2",
+   "price": "~$0.50 ea",
+   "est": 1.0,
+   "note": "Taco dressing + serving."
+  },
+  {
+   "section": "Produce",
+   "name": "Lemon",
+   "qty": "1",
+   "price": "~$0.79",
+   "est": 0.79,
+   "note": "Dahl."
+  },
+  {
+   "section": "Pantry",
+   "name": "Dried red lentils, 900 g",
+   "qty": "1",
+   "price": "~$3.99",
+   "est": 3.99,
+   "note": "Monday dahl."
+  },
+  {
+   "section": "Pantry",
+   "name": "Grace coconut milk, 400 mL",
+   "qty": "1",
+   "price": "$1.47",
+   "est": 1.47,
+   "note": "Monday dahl. Walmart ad is Grace brand; match depends on No Frills carrying Grace (Zehrs has Aroy-D for $2.00).",
+   "match": {
+    "flyer_id": 8268347,
+    "item_id": 1060945644
+   }
+  },
+  {
+   "section": "Pantry",
+   "name": "Diced tomatoes, 398 mL",
+   "qty": "1",
+   "price": "~$1.29",
+   "est": 1.29,
+   "note": "Monday dahl."
+  },
+  {
+   "section": "Pantry",
+   "name": "GF vegetable broth, 900 mL",
+   "qty": "1",
+   "price": "~$2.99",
+   "est": 2.99,
+   "note": "Monday dahl — check the label says gluten-free."
+  },
+  {
+   "section": "Pantry",
+   "name": "100% corn tortillas",
+   "qty": "1 pack",
+   "price": "~$3.99",
+   "est": 3.99,
+   "note": "Tuesday tacos — check the label is 100% corn / GF."
+  },
+  {
+   "section": "Pantry",
+   "name": "Sour cream, 250 mL",
+   "qty": "1",
+   "price": "~$2.29",
+   "est": 2.29,
+   "note": "Taco avocado dressing."
+  },
+  {
+   "section": "Pantry",
+   "name": "GF hamburger buns",
+   "qty": "1 pack",
+   "price": "~$6.99",
+   "est": 6.99,
+   "note": "Thursday burgers (or use lettuce wraps)."
+  },
+  {
+   "section": "Pantry",
+   "name": "GF breadcrumbs",
+   "qty": "1",
+   "price": "~$4.49",
+   "est": 4.49,
+   "note": "Thursday burgers (1/4 cup)."
+  },
+  {
+   "section": "Pantry",
+   "name": "Roasted unsalted peanuts",
+   "qty": "1 small bag",
+   "price": "~$3.49",
+   "est": 3.49,
+   "note": "Sunday kung pao."
+  },
+  {
+   "section": "Pantry",
+   "name": "Rooster rice, 2 kg",
+   "qty": "1",
+   "price": "$6.88",
+   "est": 6.88,
+   "note": "Kung pao, dahl and teriyaki tofu. No Frills sale."
+  },
+  {
+   "section": "Pantry",
+   "name": "McCain hash browns, 800 g (frozen)",
+   "qty": "1",
+   "price": "$2.25",
+   "est": 2.25,
+   "note": "Weekly staple — breakfast hash; check the label is GF / no wheat coating. No Frills sale (800 g is the closest to 1 kg)."
+  },
+  {
+   "section": "Pantry",
+   "name": "Unsweetened almond milk, 1.89 L",
+   "qty": "1",
+   "price": "~$3.99",
+   "est": 3.99,
+   "note": "Weekly staple. No competitor ad beats No Frills at a comparable size this week."
+  }
+ ],
+ "pantry": [
+  "GF tamari",
+  "Rice vinegar",
+  "Honey",
+  "Cornstarch",
+  "Toasted sesame oil",
+  "GF hoisin (optional)",
+  "Dried red chilies or chili flakes",
+  "Garam masala & turmeric (check GF)",
+  "Tajín or chili powder (check GF)",
+  "Mayonnaise",
+  "Dijon mustard",
+  "GF Worcestershire",
+  "Dried Italian herbs",
+  "Olive oil & neutral oil",
+  "Salt & pepper"
+ ]
+}

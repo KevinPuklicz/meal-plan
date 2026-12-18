@@ -1,0 +1,37 @@
+[
+ {
+  "name": "Large eggs, dozen",
+  "price": "$2.98",
+  "store": "Food Basics",
+  "address": "851 Fischer-Hallman Rd, Kitchener",
+  "proof": "proofs/large-eggs-dozen.jpg"
+ },
+ {
+  "name": "Farmer's Market yellow onions, 3 lb bag",
+  "price": "$1.50",
+  "store": "Zehrs",
+  "address": "555 Davenport Road, Waterloo",
+  "proof": "proofs/farmer-s-market-yellow-onions-3-lb-bag.jpg"
+ },
+ {
+  "name": "Broccoli crowns",
+  "price": "$0.99",
+  "store": "Food Basics",
+  "address": "851 Fischer-Hallman Rd, Kitchener",
+  "proof": "proofs/broccoli-crowns.jpg"
+ },
+ {
+  "name": "Baby spinach, 312 g",
+  "price": "$5.00",
+  "store": "FreshCo",
+  "address": "425 University Ave. E, Waterloo",
+  "proof": "proofs/baby-spinach-312-g.jpg"
+ },
+ {
+  "name": "Grace coconut milk, 400 mL",
+  "price": "$1.47",
+  "store": "Walmart",
+  "address": "70 Bridgeport Road East, Waterloo",
+  "proof": "proofs/grace-coconut-milk-400-ml.jpg"
+ }
+]
