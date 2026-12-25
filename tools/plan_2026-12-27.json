@@ -1,0 +1,367 @@
+{
+ "week_of": "2026-12-27",
+ "flyer_dates": "Dec 25 – Dec 31",
+ "postal_code": "N2L3G1",
+ "shop_at": {
+  "name": "No Frills (Paul & Mallory's)",
+  "address": "24 Forwell Creek Rd, Waterloo"
+ },
+ "dinners": [
+  {
+   "day": "Sun Dec 27",
+   "name": "Spicy Thai basil ground turkey",
+   "time": "20 min",
+   "site": "Slender Kitchen",
+   "url": "https://slenderkitchen.com/recipe/spicy-thai-basil-ground-turkey",
+   "note": "★ Favorite. Substitute GF tamari for the soy sauce and check the chili garlic sauce and fish sauce labels. Use the 450 g pack of turkey (about 3/4 of the recipe) and 1 green pepper. Regular basil works if there's no Thai basil. Serve over jasmine rice with sautéed bok choy.",
+   "dish": "thai basil turkey",
+   "protein": "turkey",
+   "cuisine": "thai"
+  },
+  {
+   "day": "Mon Dec 28",
+   "name": "Korean beef bowls",
+   "time": "20 min",
+   "site": "Well Plated",
+   "url": "https://www.wellplated.com/korean-beef-bowl/",
+   "note": "Substitute GF tamari for the low-sodium soy sauce (the recipe's own GF swap). Cook the full 450 g pack (recipe serves 4) — leftovers make 2 lunches. Serve over rice with the quick-pickled shredded carrots and sliced English cucumber.",
+   "dish": "korean beef bowl",
+   "protein": "beef",
+   "cuisine": "korean"
+  },
+  {
+   "day": "Tue Dec 29",
+   "name": "Blackened salmon",
+   "time": "20 min (+ 30 min sweet potatoes roasting alongside)",
+   "site": "Wholesome Yum",
+   "url": "https://www.wholesomeyum.com/blackened-salmon/",
+   "note": "Naturally GF — the spice rub is made from scratch (just check your smoked paprika is pure spice). Halve it: 2 fillets (~3/4 lb). Put cubed sweet potatoes in a 425°F oven first (~30 min) and roast the broccoli on the same pan for the last 15 min; sear the salmon while they finish.",
+   "dish": "blackened salmon",
+   "protein": "salmon",
+   "cuisine": "cajun"
+  },
+  {
+   "day": "Wed Dec 30",
+   "name": "Chicken lettuce wraps",
+   "time": "30 min",
+   "site": "Feel Good Foodie",
+   "url": "https://feelgoodfoodie.net/recipe/chicken-lettuce-cups",
+   "note": "Substitute GF tamari for the soy sauce (the recipe suggests it) and check the sriracha label. Use the 450 g pack of ground chicken (about 3/4 of the recipe) with green pepper in place of red; serve in butter lettuce cups with a little rice on the side.",
+   "dish": "chicken lettuce wraps",
+   "protein": "chicken",
+   "cuisine": "chinese"
+  },
+  {
+   "day": "Thu Dec 31",
+   "name": "Tomato and pepper poached cod (bacalao a la Riojana)",
+   "time": "45 min",
+   "site": "The Mediterranean Dish",
+   "url": "https://www.themediterraneandish.com/poached-cod-in-tomatoes-and-peppers-bacalao-a-la-riojana/",
+   "note": "Naturally GF — skip the crusty bread and serve over rice. Halve the fish: one 400 g bag of frozen cod, thawed and cut into 2–3 pieces; make the full sauce (a 796 mL can of crushed tomatoes) and freeze the extra.",
+   "dish": "spanish cod in tomato sauce",
+   "protein": "white fish",
+   "cuisine": "spanish"
+  },
+  {
+   "day": "Fri Jan 1",
+   "name": "Easy huevos rancheros",
+   "time": "30 min",
+   "site": "She Wears Many Hats",
+   "url": "https://shewearsmanyhats.com/easy-huevos-rancheros-recipe/",
+   "note": "Use 100% corn tortillas and a GF-labelled salsa. Use plain canned black beans (warm with 1/2 tsp cumin and mash slightly, per the recipe note). 4 eggs, 4 tortillas serves 2; feta in place of cotija; top with avocado and cilantro. An easy New Year's Day dinner.",
+   "dish": "huevos rancheros",
+   "protein": "eggs",
+   "cuisine": "mexican"
+  }
+ ],
+ "groceries": [
+  {
+   "section": "Proteins",
+   "name": "Ground turkey, 450 g",
+   "qty": "1 pack",
+   "price": "$6.00",
+   "est": 6.0,
+   "note": "Sunday Thai basil turkey. Sobeys ad is its Compliments store brand ($6.00 each when you buy 2 or more — the turkey + chicken make 2 — vs $7.49 single); match depends on No Frills accepting it against its own ground turkey.",
+   "match": {
+    "flyer_id": 8291559,
+    "item_id": 1062794900
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "Lean ground beef, 2 x 450 g",
+   "qty": "1 pack (use 1, freeze 1)",
+   "price": "$8.88",
+   "est": 8.88,
+   "note": "Monday Korean beef bowls; freeze the second 450 g. No Frills member price."
+  },
+  {
+   "section": "Proteins",
+   "name": "Atlantic salmon fillet",
+   "qty": "~3/4 lb (2 fillets)",
+   "price": "~$12.99/lb",
+   "est": 9.74,
+   "note": "Tuesday blackened salmon. No salmon deal beats No Frills this week (Zehrs portions work out to ~$42/kg)."
+  },
+  {
+   "section": "Proteins",
+   "name": "Ground chicken, 450 g",
+   "qty": "1 pack",
+   "price": "$6.00",
+   "est": 6.0,
+   "note": "Wednesday lettuce wraps. Sobeys ad is its Compliments store brand ($6.00 each when you buy 2 or more — the turkey + chicken make 2 — vs $7.49 single); match depends on No Frills accepting it against its own ground chicken.",
+   "match": {
+    "flyer_id": 8291559,
+    "item_id": 1062794900
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "SeaQuest cod fillets, 400 g (frozen)",
+   "qty": "1 bag",
+   "price": "$7.50",
+   "est": 7.5,
+   "note": "Thursday poached cod. No Frills sale (also tilapia/basa/sole/pollock — pick cod)."
+  },
+  {
+   "section": "Proteins",
+   "name": "Large eggs, dozen",
+   "qty": "2",
+   "price": "$4.99",
+   "est": 9.98,
+   "note": "Weekly staple — breakfast hash (1 dozen) + Friday huevos rancheros (4 eggs). Sobeys ad is its Compliments store brand; match depends on No Frills accepting it against no name large eggs.",
+   "match": {
+    "flyer_id": 8291559,
+    "item_id": 1062795063
+   }
+  },
+  {
+   "section": "Proteins",
+   "name": "Feta, ~200 g",
+   "qty": "1",
+   "price": "~$4.99",
+   "est": 4.99,
+   "note": "Friday huevos rancheros (stands in for cotija)."
+  },
+  {
+   "section": "Produce",
+   "name": "Green peppers, pkg of 4",
+   "qty": "1",
+   "price": "$4.99",
+   "est": 4.99,
+   "note": "Thai basil turkey (1) + lettuce wraps (1/2) + breakfast hash (2). No Frills sale."
+  },
+  {
+   "section": "Produce",
+   "name": "Farmer's Market yellow onions, 3 lb bag",
+   "qty": "1",
+   "price": "$2.99",
+   "est": 2.99,
+   "note": "Thai turkey, lettuce wraps, cod + breakfast hash. No Frills sale."
+  },
+  {
+   "section": "Produce",
+   "name": "Sweet potatoes",
+   "qty": "~1.5 lb",
+   "price": "$1.49/lb",
+   "est": 2.23,
+   "note": "Tuesday roasted with the salmon. No Frills sale."
+  },
+  {
+   "section": "Produce",
+   "name": "Broccoli crowns",
+   "qty": "1",
+   "price": "$2.49",
+   "est": 2.49,
+   "note": "Tuesday, roasted with the salmon. No Frills sale."
+  },
+  {
+   "section": "Produce",
+   "name": "Baby bok choy",
+   "qty": "~3/4 lb",
+   "price": "$1.98/lb",
+   "est": 1.48,
+   "note": "Sunday side with the Thai basil turkey. No Frills sale."
+  },
+  {
+   "section": "Produce",
+   "name": "Jumbo carrots",
+   "qty": "~1 lb",
+   "price": "$0.98/lb",
+   "est": 0.98,
+   "note": "Korean bowl pickled carrots + lettuce wraps. No Frills sale."
+  },
+  {
+   "section": "Produce",
+   "name": "English cucumber",
+   "qty": "1",
+   "price": "$1.79",
+   "est": 1.79,
+   "note": "Monday Korean beef bowls. No Frills sale."
+  },
+  {
+   "section": "Produce",
+   "name": "White or brown mushrooms, 227 g",
+   "qty": "1",
+   "price": "$1.95",
+   "est": 1.95,
+   "note": "Wednesday lettuce wraps (4 oz). Farm Boy ad ($1.95 vs No Frills $2.49).",
+   "match": {
+    "flyer_id": 8289136,
+    "item_id": 1062557693
+   }
+  },
+  {
+   "section": "Produce",
+   "name": "Butter (Boston) lettuce",
+   "qty": "1 head",
+   "price": "~$2.99",
+   "est": 2.99,
+   "note": "Wednesday lettuce cups."
+  },
+  {
+   "section": "Produce",
+   "name": "Avocados, pkg of 5",
+   "qty": "1",
+   "price": "$2.97",
+   "est": 2.97,
+   "note": "Friday huevos rancheros + extra for lunches. No Frills sale."
+  },
+  {
+   "section": "Produce",
+   "name": "Fresh ginger",
+   "qty": "small knob (~1/4 lb)",
+   "price": "$2.49/lb",
+   "est": 0.62,
+   "note": "Korean beef + lettuce wraps. No Frills sale."
+  },
+  {
+   "section": "Produce",
+   "name": "Garlic",
+   "qty": "1 head",
+   "price": "~$0.99",
+   "est": 0.99,
+   "note": "Most dinners."
+  },
+  {
+   "section": "Produce",
+   "name": "Green onions",
+   "qty": "2 bunches",
+   "price": "~$1.29 ea",
+   "est": 2.58,
+   "note": "Korean beef bowls (lots) + lettuce wraps."
+  },
+  {
+   "section": "Produce",
+   "name": "Fresh basil (Thai basil if available)",
+   "qty": "1 pack",
+   "price": "~$2.99",
+   "est": 2.99,
+   "note": "Sunday Thai basil turkey."
+  },
+  {
+   "section": "Produce",
+   "name": "Fresh cilantro",
+   "qty": "1 bunch",
+   "price": "~$1.29",
+   "est": 1.29,
+   "note": "Friday huevos rancheros."
+  },
+  {
+   "section": "Produce",
+   "name": "Fresh parsley",
+   "qty": "1 bunch",
+   "price": "~$1.29",
+   "est": 1.29,
+   "note": "Thursday cod garnish."
+  },
+  {
+   "section": "Pantry",
+   "name": "Roasted red peppers, jar ~370 mL",
+   "qty": "1",
+   "price": "~$3.49",
+   "est": 3.49,
+   "note": "Thursday cod (stands in for piquillo peppers)."
+  },
+  {
+   "section": "Pantry",
+   "name": "Crushed tomatoes, 796 mL",
+   "qty": "1",
+   "price": "~$1.99",
+   "est": 1.99,
+   "note": "Thursday cod."
+  },
+  {
+   "section": "Pantry",
+   "name": "Water chestnuts, 227 mL can",
+   "qty": "1",
+   "price": "~$1.79",
+   "est": 1.79,
+   "note": "Wednesday lettuce wraps."
+  },
+  {
+   "section": "Pantry",
+   "name": "Black beans, 540 mL",
+   "qty": "1",
+   "price": "~$1.29",
+   "est": 1.29,
+   "note": "Friday huevos rancheros."
+  },
+  {
+   "section": "Pantry",
+   "name": "Salsa, ~430 mL jar",
+   "qty": "1",
+   "price": "~$3.49",
+   "est": 3.49,
+   "note": "Friday huevos rancheros — check the label is GF."
+  },
+  {
+   "section": "Pantry",
+   "name": "100% corn tortillas",
+   "qty": "1 pack",
+   "price": "~$3.99",
+   "est": 3.99,
+   "note": "Friday huevos rancheros — check the label is 100% corn / GF."
+  },
+  {
+   "section": "Pantry",
+   "name": "Frozen hash brown / diced potatoes, 400–750 g",
+   "qty": "1",
+   "price": "$3.00",
+   "est": 3.0,
+   "note": "Weekly staple — breakfast hash; check the label is GF / no wheat coating. Zehrs ad is Cavendish Farms (selected varieties, 400–750 g); match depends on No Frills carrying Cavendish hash browns — otherwise ~$4.49 for no name 1 kg.",
+   "match": {
+    "flyer_id": 8288724,
+    "item_id": 1062462339
+   }
+  },
+  {
+   "section": "Pantry",
+   "name": "Unsweetened almond milk, 1.89 L",
+   "qty": "1",
+   "price": "~$3.99",
+   "est": 3.99,
+   "note": "Weekly staple. No competitor ad beats No Frills at a comparable size this week (Walmart Simple Sip is 1.75 L for $3.98)."
+  }
+ ],
+ "pantry": [
+  "Jasmine rice",
+  "GF tamari",
+  "Fish sauce (check GF)",
+  "Chili garlic sauce (check GF)",
+  "Sriracha (check GF)",
+  "Rice vinegar",
+  "Honey",
+  "Toasted sesame oil",
+  "Sesame seeds",
+  "Creamy peanut butter",
+  "Roasted peanuts",
+  "Red pepper flakes",
+  "Sweet & smoked paprika, onion & garlic powder, cayenne, thyme, oregano",
+  "Ground cumin",
+  "Bay leaf",
+  "Butter",
+  "Olive oil & neutral oil",
+  "Salt & pepper"
+ ]
+}

@@ -1,0 +1,37 @@
+[
+ {
+  "name": "Ground turkey, 450 g",
+  "price": "$6.00",
+  "store": "Sobeys",
+  "address": "640 Parkside Drive, Waterloo",
+  "proof": "proofs/ground-turkey-450-g.jpg"
+ },
+ {
+  "name": "Ground chicken, 450 g",
+  "price": "$6.00",
+  "store": "Sobeys",
+  "address": "640 Parkside Drive, Waterloo",
+  "proof": "proofs/ground-chicken-450-g.jpg"
+ },
+ {
+  "name": "Large eggs, dozen",
+  "price": "$4.99",
+  "store": "Sobeys",
+  "address": "640 Parkside Drive, Waterloo",
+  "proof": "proofs/large-eggs-dozen.jpg"
+ },
+ {
+  "name": "White or brown mushrooms, 227 g",
+  "price": "$1.95",
+  "store": "Farm Boy",
+  "address": "417 King Street North, Waterloo",
+  "proof": "proofs/white-or-brown-mushrooms-227-g.jpg"
+ },
+ {
+  "name": "Frozen hash brown / diced potatoes, 400\u2013750 g",
+  "price": "$3.00",
+  "store": "Zehrs",
+  "address": "450 Erb St. West, Waterloo",
+  "proof": "proofs/frozen-hash-brown-diced-potatoes-400-750.jpg"
+ }
+]
