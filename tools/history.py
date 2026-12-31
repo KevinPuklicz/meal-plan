@@ -104,6 +104,11 @@ def show(weeks):
     for f in favs:
         if norm_url(f["url"]) not in recent_fav:
             print("   ", f["name"], f["url"])
+    sw = [s for s in load(os.path.join(TOOLS, "swaps.json"), []) if s.get("old")]
+    if sw:
+        print("\nSwapped out recently (they passed on these; don't plan them for 6 weeks):")
+        for s in sw[-12:]:
+            print(f"    {s['week']}  {s.get('old_dish') or '-'} | {s['old']} -> {s['new']}")
     blocked = load(os.path.join(TOOLS, "blocked.json"), [])
     print("\nNot again (never use):")
     for b in blocked:
@@ -120,6 +125,13 @@ def check(plan_path):
     blocked = load(os.path.join(TOOLS, "blocked.json"), [])
     b_urls = {norm_url(b["url"]) for b in blocked}
     b_dish = {norm_key(b.get("dish")) for b in blocked if b.get("dish")}
+
+    swapped = {}
+    if history:
+        since = history[-LOOKBACK_DISH:][0]["week_of"]
+        for s in load(os.path.join(TOOLS, "swaps.json"), []):
+            if s.get("old_url") and s["week"] >= since:
+                swapped[norm_url(s["old_url"])] = swapped[norm_key(s.get("old_dish")) or norm_url(s["old_url"])] = s["week"]
 
     errors, warns = [], []
     dinners = plan["dinners"]
@@ -139,6 +151,8 @@ def check(plan_path):
         u, k = norm_url(d["url"]), norm_key(d.get("dish"))
         if u in b_urls or k in b_dish:
             errors.append(f"{d['name']}: on the Not again list")
+        if u in swapped or k in swapped:
+            errors.append(f"{d['name']}: they swapped this dish out the week of {swapped.get(u) or swapped.get(k)}")
         if u in favs:
             if u in recent_fav:
                 errors.append(f"{d['name']}: favorite already used week of {recent_fav[u]} (favorites must skip {LOOKBACK_FAV} weeks)")

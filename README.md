@@ -14,7 +14,7 @@ Weekly gluten-free dinner plan for No Frills Waterloo, with price-match proofs.
 
 ## Price rules
 
-- `python3 tools/prices.py deals <week_of>` compares every dinner and staple category across all the flyers by unit price, using only ads that are valid on the Saturday and Sunday of the shopping weekend. `search` looks up anything else.
+- `python3 tools/prices.py deals <week_of>` compares every dinner and staple category across all the flyers by unit price, using only ads that are valid from Friday to Sunday of the shopping weekend. `search` looks up anything else.
 - `python3 tools/prices.py pantry <week_of>` lists shelf items bought in the last 6 weeks. Items that should be left over go in the plan's `have_already` list instead of the groceries.
 - `python3 tools/prices.py check tools/plan_<week>.json` must pass before publishing: every match is in date and at least $0.25 cheaper than No Frills, all staples are listed, and there is no pork.
 - Each matched grocery has `nf_est` (No Frills cost for the same quantity) and `nf_basis` (`flyer` or `estimate`), which the page and email use to show savings.
@@ -22,3 +22,8 @@ Weekly gluten-free dinner plan for No Frills Waterloo, with price-match proofs.
 ## Creativity rules
 
 - `history.py show` prints the creative-dinner brief, and `history.py check` enforces it: each dinner has a `format` (max 2 of any one per week) and a short `hook` shown in the email, and each week includes at least one cuisine not used in the last 6 weeks. Edit `CREATIVE` in `tools/history.py` to tune it.
+
+## Stores and swaps
+
+- No Frills price-matches FreshCo, Real Canadian Superstore, Food Basics, Metro, Sobeys, Walmart and Giant Tiger. The list is `DEFAULT_MERCHANTS` in `tools/flyerkit.py`.
+- The email's **⇄ Swap** link sends a "Swap: <meal>" email. A second scheduled task replaces that dinner, records it in `tools/swaps.json` (`tools/swaps.py`) and emails an updated plan.

@@ -46,6 +46,8 @@ def main(plan_path):
 
     o = [f"<div style='max-width:680px;margin:0 auto;font-family:Arial,Helvetica,sans-serif;color:#1f2421;font-size:15px;line-height:1.45'>"]
     o.append(f"<p style='margin:0 0 12px;color:{MUTED}'>Flyers {e(plan['flyer_dates'])} · {e(plan['shop_at']['name'])}, {e(plan['shop_at']['address'])} · 6 dinners, gluten-free, ≤45 min</p>")
+    if plan.get("update_note"):
+        o.append(f"<p style='margin:0 0 12px;padding:10px 12px;background:#eef5f0;border-left:4px solid {GREEN}'><b>Updated plan.</b> {e(plan['update_note'])}</p>")
     # Bulletproof button
     o.append(f"<table role='presentation' cellpadding='0' cellspacing='0' style='margin:14px 0 6px'><tr>"
              f"<td bgcolor='{GREEN}' style='background-color:{GREEN};border-radius:8px'>"
@@ -66,9 +68,12 @@ def main(plan_path):
               "&body=" + quote(f"{d['url']}\n\n(Just hit send. This dish won't be planned again.)"))
         star += f" · <a href='{e(nt)}' style='color:#a33;font-size:13px;text-decoration:none'>✕ Not again</a>"
         hook = f"<br><i>{e(d['hook'])}</i>" if d.get("hook") else ""
+        sw = (f"mailto:{FAV_TO}?subject=" + quote(f"Swap: {d['name']}") +
+              "&body=" + quote(f"{d['url']}\nWeek of {week}\n\nWhat I'd like instead (optional): \n\n(Hit send. You'll get an updated plan and list.)"))
+        star = f"<a href='{e(sw)}' style='color:{GREEN};font-size:13px;text-decoration:none'>⇄ Swap</a> · " + star
         o.append(f"<p style='margin:0 0 10px'><b>{e(d['day'])}</b> — <a href='{e(d['url'])}' style='color:{GREEN};font-weight:bold'>{e(d['name'])}</a> "
                  f"<span style='color:{MUTED}'>({e(d['site'])}, {e(d['time'])})</span> · {star}{hook}<br><span style='color:{MUTED};font-size:14px'>{e(d['note'])}</span></p>")
-    o.append(f"<p style='margin:4px 0 0;font-size:12px;color:{MUTED}'>Tap ☆ Favorite on any dinner you loved, or ✕ Not again on one you didn't, and hit send. Favorites come back about once a month. "
+    o.append(f"<p style='margin:4px 0 0;font-size:12px;color:{MUTED}'>Not feeling one? Tap ⇄ Swap, add what you'd like instead if you want, and hit send. Swaps are picked up around 9 AM and 5 PM on Friday and Saturday. Tap ☆ Favorite on any dinner you loved, or ✕ Not again on one you didn't, and hit send. Favorites come back about once a month. "
              f"<a href='{SITE}/favorites.html' style='color:{GREEN}'>See all favorites</a></p>")
 
     o.append(f"<h2 style='font-size:18px;color:{GREEN};margin:20px 0 8px'>Price matches ({len(matches)}){f' — save about ${saved:.2f}' if saved else ''}</h2>"
@@ -104,7 +109,7 @@ def main(plan_path):
     if plan.get("have_already"):
         o.append(f"<p style='margin:10px 0;font-size:14px'><b>Bought recently, so not on the list:</b> {e(' · '.join(plan['have_already']))}. Check you still have enough.</p>")
     o.append(f"<p style='margin:10px 0;font-size:14px'><b>Pantry check:</b> {e(' · '.join(plan['pantry']))}</p>")
-    o.append(f"<p style='margin:18px 0 0;font-size:12px;color:{MUTED}'>Estimates assume 2 servings per dinner. Price matches are at staff discretion and need the same item and size. Check labels on sauces, spices and broths for gluten.</p></div>")
+    o.append(f"<p style='margin:18px 0 0;font-size:12px;color:{MUTED}'>Estimates assume 2 servings per dinner. Price matches are at staff discretion and need the same brand and size (store brands and plain meat or produce can be comparable). Check labels on sauces, spices and broths for gluten.</p></div>")
     print("".join(o))
 
 

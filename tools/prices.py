@@ -5,8 +5,8 @@
     python3 tools/prices.py pantry <week_of>            # shelf items bought in the last 6 weeks
     python3 tools/prices.py check tools/plan_<week>.json  # exit 1 on problems
 
-week_of is the plan's Sunday. Only ads you can use on BOTH the Saturday before and
-that Sunday are shown, so an expiring flyer can't slip into the plan.
+week_of is the plan's Sunday. Only ads good for the whole shopping window, Friday
+night to that Sunday, are shown, so an expiring flyer can't slip into the plan.
 
 Unit prices are worked out only when the ad gives one clear size. "?" means the ad
 covers several products or sizes, or gives none: read the text and compare by hand.
@@ -34,7 +34,7 @@ LB = 453.592
 # category: (include, exclude)
 PREP = (r"breaded|batter|nugget|strips|popcorn|burger|patties|kabob|skewer|appetizer|\bring\b|cocktail|"
         r"smoked|marinated|stuffed|cooked|sausage|kolbassa|bacon|deli|soup|broth|bouillon|dog food|gift|"
-        r"plant.based|(chicken|beef).?less\b|wiener|(beef|veal) (&|and) pork|snack|chips|dumpling|roll|pot pie|noodle|meatball|entr[eé]e|wing|salami|pizza|"
+        r"plant.based|(chicken|beef).?less\b|wiener|hot dog|(beef|veal) (&|and) pork|snack|chips|dumpling|roll|pot pie|noodle|meatball|entr[eé]e|wing|salami|pizza|"
         r"halal chicken nugget|treat|meals|sauce|pepperoni|flakes")
 CATS = {
     "chicken": (r"chicken", PREP + r"|broth"),
@@ -76,13 +76,13 @@ PERISHABLE_PANTRY = (r"almond (milk|breeze)|silk|hash ?brown|yogurt|sour cream|c
 
 def shop_days(week_of):
     sun = date.fromisoformat(week_of)
-    return sun - timedelta(days=1), sun
+    return sun - timedelta(days=2), sun  # they shop Friday night, Saturday or Sunday
 
 
 def usable(item, week_of):
-    sat, sun = shop_days(week_of)
+    fri, sun = shop_days(week_of)
     a, b = item.get("valid_from") or "", item.get("valid_to") or ""
-    return bool(a and b) and a[:10] <= sat.isoformat() and b[:10] >= sun.isoformat()
+    return bool(a and b) and a[:10] <= fri.isoformat() and b[:10] >= sun.isoformat()
 
 
 def load_items(week_of):
@@ -120,7 +120,7 @@ def unit_price(i, count_ok=False):
         return None
     text = f"{i['name']} {i.get('desc', '')}".lower()
     per = i.get("per", "").lower()
-    if per in ("/lb", "lb", "per lb") and not re.search(r"\blb bag|\bor\b", i["name"].lower()):
+    if re.fullmatch(r"(/|per )?lb\.?( ?\$?[\d.,]+ ?/ ?kg)?", per) and not re.search(r"\blb bag|\bor\b", i["name"].lower()):
         return price / LB * 100, "per 100 g"
     if per and ("lb" in per or "when you buy" in per or "/100" in per):
         return None
@@ -135,6 +135,8 @@ def unit_price(i, count_ok=False):
         m = re.search(r"\b(6|12|18|30)\b ?(?:'s|pk|pack|ct|eggs)|\b(dozen)\b", text)
         if m:
             return price / (12 if m.group(2) else int(m.group(1))), "each"
+    text = re.sub(r"(\d+) ?x ?(\d+(?:\.\d+)?) ?(kg|g|ml|l)\b",
+                  lambda m: f"{int(m.group(1)) * float(m.group(2)):g} {m.group(3)}", text)
     sizes = set()
     for n, u in re.findall(r"(\d+(?:\.\d+)?) ?(kg|g|lb|ml|l)\b(?! ?per)", re.sub(r"\d+[-–]\d+ (per|ct per) lb|per lb", "", text)):
         k, base = {"kg": (1000, "g"), "g": (1, "g"), "lb": (LB, "g"), "ml": (1, "mL"), "l": (1000, "mL")}[u]
@@ -174,8 +176,8 @@ def show_items(items, count_ok=False):
 
 
 def header(week_of, used):
-    sat, sun = shop_days(week_of)
-    print(f"Ads usable on both {sat} and {sun}:")
+    fri, sun = shop_days(week_of)
+    print(f"Ads usable from {fri} to {sun}:")
     for m, a, b, fid, n in used:
         print(f"  {m}: {a} to {b} (flyer {fid}, {n} items)")
     have = " ".join(u[0].lower() for u in used)
@@ -258,7 +260,11 @@ def check(path):
             fails.append(f"{n}: item {m['item_id']} isn't in that flyer")
             continue
         if not usable(i, week):
-            fails.append(f"{n}: {f['merchant']} ad runs {i['valid_from'][:10]} to {i['valid_to'][:10]}, not good for both shopping days")
+            fails.append(f"{n}: {f['merchant']} ad runs {i['valid_from'][:10]} to {i['valid_to'][:10]}, not good for the whole Friday-Sunday shopping window")
+        add_detail([i])
+        cond = f"{i['pre']} {i['per']}"
+        if re.search(r"\d ?/|when you buy|member", cond, re.I):
+            fails.append(f"{n}: the ad price is a multi-buy or member price ('{cond.strip()}'), which No Frills may refuse — drop the match")
         if i.get("price") and money(g["price"]) != float(i["price"]):
             warns.append(f"{n}: list says {g['price']} but the ad says ${i['price']} — fix it, or explain in the note (e.g. multi-buy)")
         if not isinstance(g.get("nf_est"), (int, float)) or g.get("nf_basis") not in ("flyer", "estimate"):

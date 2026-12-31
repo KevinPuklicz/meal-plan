@@ -26,9 +26,11 @@ from PIL import Image, ImageDraw, ImageFont
 BACKFLIPP = "https://backflipp.wishabi.com/flipp"
 DAM = "https://dam.flippenterprise.net/api/flipp"
 IMG_HOST = "https://f.wishabi.net/"
-# No Frills (where they shop) + the stores they price-match against.
+# No Frills (where they shop) + the only stores it price-matches (confirmed Dec 31, 2026).
+# Farm Boy and Zehrs are NOT price-matched, so they are left out on purpose.
 DEFAULT_MERCHANTS = [
-    "No Frills", "Farm Boy", "Food Basics", "FreshCo", "Zehrs", "Sobeys", "Walmart",
+    "No Frills", "FreshCo", "Real Canadian Superstore", "Food Basics", "Metro", "Sobeys", "Walmart",
+    "Giant Tiger",
 ]
 UA = {"User-Agent": "Mozilla/5.0 (meal-planner; personal use)"}
 _session = requests.Session()

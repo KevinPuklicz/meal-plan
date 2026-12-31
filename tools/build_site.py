@@ -143,7 +143,7 @@ nav a{white-space:nowrap;padding:4px 10px;border:1px solid var(--line);border-ra
         p.append(f"<div class='card meal'><div class='day'>{e(d['day'])} · {e(d['time'])} · {e(d['site'])}{star}</div>"
                  f"<a href='{e(d['url'])}' target='_blank' rel='noopener'>{e(d['name'])}</a>{hook}<div class='note'>{e(d['note'])}</div></div>")
 
-    p.append("<p class='note'>Estimates assume 2 servings per dinner. Price matches are at staff discretion and need the same item/size. Check labels on sauces, spices and broths for gluten.</p>")
+    p.append("<p class='note'>Estimates assume 2 servings per dinner. Price matches are at staff discretion and need the same brand and size (store brands and plain meat or produce can be comparable). Check labels on sauces, spices and broths for gluten.</p>")
     p.append("</main></body></html>")
     page = "\n".join(p)
     open(os.path.join(out_dir, "index.html"), "w").write(page.replace("{fav_href}", "../../favorites.html"))
