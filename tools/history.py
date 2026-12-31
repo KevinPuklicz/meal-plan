@@ -18,6 +18,9 @@ Rules checked by `check` (the plan being checked is excluded from history):
   6. A favorite may not appear in any of the previous 3 weeks (so ≥4 weeks apart).
   7. Rotation: a protein used in last week's plan should appear at most once this week,
      and salmon/white fish not two weeks in a row → reported as warnings.
+  8. Creativity (plans from 2027-01-03 on): see CREATIVE below. Every dinner needs
+     `format` and `hook`; no format more than twice; at least 1 cuisine that wasn't
+     used in the last 6 weeks (2 is the goal).
 """
 import glob
 import json
@@ -30,6 +33,30 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOOLS = os.path.join(ROOT, "tools")
 LOOKBACK_DISH = 6
 LOOKBACK_FAV = 3
+
+CREATIVE_FROM = "2027-01-03"
+FORMATS = ["bowl", "skillet", "stir-fry", "tacos & wraps", "curry", "soup & stew", "sheet pan", "salad",
+           "noodles & pasta", "rice dish", "fritters & cakes", "stuffed", "skewers & kebabs", "eggs", "roast & bake",
+           "pan sauce"]
+CREATIVE = """
+CREATIVE DINNERS (Kevin asked for more creative suggestions, Dec 31, 2026)
+- At least 4 of the 6 dinners should be something they wouldn't think of themselves: a regional dish, an
+  unexpected flavour pairing, a new texture or technique, or a surprising use of a sale item. At most 1 plain
+  weeknight standard (basic burgers, chili, stir-fry, baked fish, chicken and vegetables), not counting favorites.
+- Creative means interesting to eat, not harder: the time, gluten-free, no-pork, fully-cooked and cost rules still
+  hold. At most 2 specialty ingredients a week, sold at a regular No Frills, each used in 2 dinners if possible.
+- Search by dish or idea ("Peruvian chicken green sauce", "crispy rice salad"), not "easy healthy chicken dinner".
+  Look for a few candidates per slot and keep the most interesting one that fits.
+- Each dinner in the plan JSON also gets:
+    format: one of %s. No format more than twice a week.
+    hook: up to 15 words on what makes it worth cooking, naming real flavours or textures in the recipe
+          (e.g. "Crispy-edged rice with lime, peanuts and a cool herb salad"). No filler like "easy" or "delicious".
+- At least 1 cuisine not used in the last 6 weeks, and aim for 2.
+""" % ", ".join(FORMATS)
+CUISINE_IDEAS = ["peruvian", "filipino", "indonesian", "malaysian", "turkish", "persian", "georgian", "ethiopian",
+                 "west african", "jamaican", "brazilian", "sri lankan", "lebanese", "portuguese", "french",
+                 "hungarian", "argentinian", "colombian", "north african", "hawaiian", "burmese", "vietnamese",
+                 "korean", "spanish", "japanese"]
 
 
 def norm_url(u):
@@ -68,6 +95,9 @@ def show(weeks):
     print("\nProtein counts (last %d weeks): %s" % (len(ps), dict(prot.most_common())))
     sp = sum(has_sweet_potato(d) for p in ps for d in p["dinners"])
     print(f"Sweet potato dinners: {sp}")
+    used = {norm_key(d.get("cuisine")) for p in ps for d in p["dinners"]}
+    print(CREATIVE)
+    print("Cuisines not used lately (ideas, others are fine):", ", ".join(c for c in CUISINE_IDEAS if c not in used))
     favs = load(os.path.join(TOOLS, "favorites.json"), [])
     recent_fav = {norm_url(d["url"]) for p in ps[-LOOKBACK_FAV:] for d in p["dinners"]}
     print("\nFavorites eligible this week (not in last %d weeks):" % LOOKBACK_FAV)
@@ -132,6 +162,23 @@ def check(plan_path):
     for k, n in keys.items():
         if n > 1:
             errors.append(f"dish '{k}' appears {n} times this week")
+
+    if week >= CREATIVE_FROM:
+        for d in dinners:
+            if norm_key(d.get("format")) not in FORMATS:
+                errors.append(f"{d['name']}: 'format' must be one of: {', '.join(FORMATS)}")
+            n = len((d.get("hook") or "").split())
+            if not 1 <= n <= 15:
+                errors.append(f"{d['name']}: needs a 'hook' of 1-15 words (see history.py show, CREATIVE DINNERS)")
+        for f, n in Counter(norm_key(d.get("format")) for d in dinners if d.get("format")).items():
+            if n > 2:
+                errors.append(f"format '{f}' used {n} times this week (max 2)")
+        used = {norm_key(d.get("cuisine")) for p in history[-LOOKBACK_DISH:] for d in p["dinners"]}
+        new = {norm_key(d.get("cuisine")) for d in dinners if d.get("cuisine")} - used
+        if not new:
+            errors.append("no cuisine that's new in the last 6 weeks — swap in at least one, ideally two")
+        elif len(new) == 1:
+            warns.append(f"only one new cuisine this week ({', '.join(new)}) — aim for two")
 
     if history:
         last = Counter(d.get("protein") for d in history[-1]["dinners"])

@@ -139,8 +139,9 @@ nav a{white-space:nowrap;padding:4px 10px;border:1px solid var(--line);border-ra
     p.append("<h2 id='dinners'>Dinners</h2>")
     for d in plan["dinners"]:
         star = " <span class='fav'>★ Favorite</span>" if d["url"] in fav_urls else ""
+        hook = f"<div><i>{e(d['hook'])}</i></div>" if d.get("hook") else ""
         p.append(f"<div class='card meal'><div class='day'>{e(d['day'])} · {e(d['time'])} · {e(d['site'])}{star}</div>"
-                 f"<a href='{e(d['url'])}' target='_blank' rel='noopener'>{e(d['name'])}</a><div class='note'>{e(d['note'])}</div></div>")
+                 f"<a href='{e(d['url'])}' target='_blank' rel='noopener'>{e(d['name'])}</a>{hook}<div class='note'>{e(d['note'])}</div></div>")
 
     p.append("<p class='note'>Estimates assume 2 servings per dinner. Price matches are at staff discretion and need the same item/size. Check labels on sauces, spices and broths for gluten.</p>")
     p.append("</main></body></html>")
