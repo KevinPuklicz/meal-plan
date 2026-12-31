@@ -83,6 +83,8 @@ def main(plan_path):
 
     total = sum(g["est"] for g in plan["groceries"])
 
+    saved = sum(g["nf_est"] - g["est"] for g in matches if g.get("nf_est"))
+
     # --- page ---
     css = """
 :root{--bg:#f7f8f6;--card:#fff;--ink:#1f2421;--muted:#5d6b63;--accent:#1d5b3a;--tag:#fde7c4;--tagink:#7a4a00;--line:#e5e9e6}
@@ -111,10 +113,13 @@ nav a{white-space:nowrap;padding:4px 10px;border:1px solid var(--line);border-ra
     p.append(f"<h1>Dinner plan · week of {e(week)}</h1><div class='sub'>Flyers valid {e(plan['flyer_dates'])} · Shop at {e(plan['shop_at']['name'])}, {e(plan['shop_at']['address'])} · 6 dinners, gluten-free, ≤45 min</div>")
     p.append("<nav><a href='#matches'>Price matches</a><a href='#list'>Grocery list</a><a href='#dinners'>Dinners</a><a href='{fav_href}'>★ Favorites</a></nav>")
 
-    p.append(f"<h2 id='matches'>Price matches ({len(matches)}) — show these at the till</h2>")
+    p.append(f"<h2 id='matches'>Price matches ({len(matches)}){f', save about ${saved:.2f}' if saved else ''} — show these at the till</h2>")
     for g in matches:
+        save = ""
+        if g.get("nf_est"):
+            save = f" · save {'' if g.get('nf_basis') == 'flyer' else '~'}${g['nf_est'] - g['est']:.2f}"
         note = f" <span class='tag'>{e(g['note'])}</span>" if g.get("note") else ""
-        p.append(f"<div class='card proof'><b>{e(g['name'])}</b> — {e(g['price'])} at <b>{e(g['_store'])}</b>{note}"
+        p.append(f"<div class='card proof'><b>{e(g['name'])}</b> — {e(g['price'])} at <b>{e(g['_store'])}</b>{save}{note}"
                  f"<div class='note'>{e(g['_store_addr'])}</div><img loading='lazy' src='{g['_proof']}' alt='{e(g['_store'])} flyer ad for {e(g['name'])}'></div>")
 
     p.append(f"<h2 id='list'>Grocery list — est. ${total:.2f}</h2><div class='card'>")
@@ -125,6 +130,8 @@ nav a{white-space:nowrap;padding:4px 10px;border:1px solid var(--line);border-ra
             p.append(f"<div class='row'><label><input type='checkbox'><span>{e(g['name'])} {tag}<br><span class='note'>{e(g['qty'])}</span></span></label>"
                      f"<div class='price'>{e(g['price'])}<br>${g['est']:.2f}</div></div>")
     p.append(f"<div class='row'><b>Estimated total</b><b>${total:.2f}</b></div>")
+    if plan.get("have_already"):
+        p.append(f"<div class='note' style='margin-top:8px'>Bought recently, so not on the list: {e(' · '.join(plan['have_already']))}. Check you still have enough.</div>")
     p.append(f"<div class='note' style='margin-top:8px'>Check the pantry: {e(' · '.join(plan['pantry']))}</div></div>")
 
     favs = load_favs()
@@ -149,7 +156,7 @@ nav a{white-space:nowrap;padding:4px 10px;border:1px solid var(--line);border-ra
     summary = [{"name": g["name"], "price": g["price"], "store": g["_store"],
                 "address": g["_store_addr"], "proof": g["_proof"]} for g in matches]
     json.dump(summary, open(os.path.join(out_dir, "matches.json"), "w"), indent=1)
-    print(json.dumps({"week": week, "total": round(total, 2), "matches": summary}, indent=1))
+    print(json.dumps({"week": week, "total": round(total, 2), "saved": round(saved, 2), "matches": summary}, indent=1))
 
 
 if __name__ == "__main__":

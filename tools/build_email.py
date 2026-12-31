@@ -38,6 +38,7 @@ def main(plan_path):
     page = f"{SITE}/weeks/{week}/"
     matches = [g for g in plan["groceries"] if g.get("match")]
     total = sum(g["est"] for g in plan["groceries"])
+    saved = sum(g["nf_est"] - g["est"] for g in matches if g.get("nf_est"))
     stores = {}
     summ = os.path.join(ROOT, "weeks", week, "matches.json")
     if os.path.exists(summ):
@@ -69,15 +70,19 @@ def main(plan_path):
     o.append(f"<p style='margin:4px 0 0;font-size:12px;color:{MUTED}'>Tap ☆ Favorite on any dinner you loved, or ✕ Not again on one you didn't, and hit send. Favorites come back about once a month. "
              f"<a href='{SITE}/favorites.html' style='color:{GREEN}'>See all favorites</a></p>")
 
-    o.append(f"<h2 style='font-size:18px;color:{GREEN};margin:20px 0 8px'>Price matches ({len(matches)})</h2>"
+    o.append(f"<h2 style='font-size:18px;color:{GREEN};margin:20px 0 8px'>Price matches ({len(matches)}){f' — save about ${saved:.2f}' if saved else ''}</h2>"
              f"<table style='width:100%;border-collapse:collapse;font-size:14px'>")
     for g in matches:
         s = stores.get(g["name"], {})
         img = f"{page}proofs/{slug(g['name'])}.jpg"
         note = f"<br><span style='color:{TAGINK}'>{e(g['note'])}</span>" if g.get("note") else ""
+        save = ""
+        if g.get("nf_est"):
+            approx = "" if g.get("nf_basis") == "flyer" else "~"
+            save = f"<br><span style='color:{GREEN};font-size:13px'>save {approx}${g['nf_est'] - g['est']:.2f}</span>"
         o.append(f"<tr><td style='padding:6px 4px;border-bottom:1px solid {LINE}'><b>{e(g['name'])}</b>{note}<br>"
                  f"<a href='{img}' style='color:{GREEN};font-size:13px'>See flyer ad ›</a></td>"
-                 f"<td style='padding:6px 4px;border-bottom:1px solid {LINE};white-space:nowrap'>{e(g['price'])}</td>"
+                 f"<td style='padding:6px 4px;border-bottom:1px solid {LINE};white-space:nowrap'>{e(g['price'])}{save}</td>"
                  f"<td style='padding:6px 4px;border-bottom:1px solid {LINE}'>{e(s.get('store',''))}<br><span style='color:{MUTED}'>{e(s.get('address',''))}</span></td></tr>")
     o.append("</table>")
 
@@ -95,6 +100,8 @@ def main(plan_path):
                      f"<td style='padding:4px;border-bottom:1px solid {LINE};white-space:nowrap'>{e(g['price'])}</td>"
                      f"<td style='padding:4px;border-bottom:1px solid {LINE};text-align:right'>${g['est']:.2f}</td></tr>")
     o.append(f"<tr><td colspan='3' style='padding:8px 4px;font-weight:bold'>Estimated total</td><td style='padding:8px 4px;text-align:right;font-weight:bold'>${total:.2f}</td></tr></table>")
+    if plan.get("have_already"):
+        o.append(f"<p style='margin:10px 0;font-size:14px'><b>Bought recently, so not on the list:</b> {e(' · '.join(plan['have_already']))}. Check you still have enough.</p>")
     o.append(f"<p style='margin:10px 0;font-size:14px'><b>Pantry check:</b> {e(' · '.join(plan['pantry']))}</p>")
     o.append(f"<p style='margin:18px 0 0;font-size:12px;color:{MUTED}'>Estimates assume 2 servings per dinner. Price matches are at staff discretion and need the same item and size. Check labels on sauces, spices and broths for gluten.</p></div>")
     print("".join(o))

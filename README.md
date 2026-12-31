@@ -11,3 +11,10 @@ Weekly gluten-free dinner plan for No Frills Waterloo, with price-match proofs.
 - Each dinner in a plan has `dish`, `protein` and `cuisine` tags. `python3 tools/history.py check tools/plan_<week>.json` must pass before publishing: no dish from the last 6 weeks (from any site), max 1 per protein (2 for chicken), max 1 sweet-potato dinner, no repeated cuisine, favorites at most once every 4 weeks, nothing on the Not again list.
 - `python3 tools/history.py show` prints the last 6 weeks, protein counts, eligible favorites and the Not again list.
 - The email's **✕ Not again** link sends a "Not again: <meal>" email; the weekly run adds it to `tools/blocked.json` via `favorites.py block`.
+
+## Price rules
+
+- `python3 tools/prices.py deals <week_of>` compares every dinner and staple category across all the flyers by unit price, using only ads that are valid on the Saturday and Sunday of the shopping weekend. `search` looks up anything else.
+- `python3 tools/prices.py pantry <week_of>` lists shelf items bought in the last 6 weeks. Items that should be left over go in the plan's `have_already` list instead of the groceries.
+- `python3 tools/prices.py check tools/plan_<week>.json` must pass before publishing: every match is in date and at least $0.25 cheaper than No Frills, all staples are listed, and there is no pork.
+- Each matched grocery has `nf_est` (No Frills cost for the same quantity) and `nf_basis` (`flyer` or `estimate`), which the page and email use to show savings.
