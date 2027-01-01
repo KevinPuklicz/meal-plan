@@ -1,0 +1,16 @@
+[
+ {
+  "name": "Cilantro + mint, 1 bunch each",
+  "price": "$0.99 ea",
+  "store": "FreshCo",
+  "address": "425 University Ave. E, Waterloo",
+  "proof": "proofs/cilantro-mint-1-bunch-each.jpg"
+ },
+ {
+  "name": "PC Blue Menu brown or green lentils, 900 g",
+  "price": "$3.50",
+  "store": "Real Canadian Superstore",
+  "address": "875 Highland Road West, Kitchener",
+  "proof": "proofs/pc-blue-menu-brown-or-green-lentils-900-.jpg"
+ }
+]

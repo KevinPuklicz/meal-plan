@@ -1,0 +1,318 @@
+{
+ "week_of": "2027-01-03",
+ "flyer_dates": "Jan 1 – Jan 6",
+ "postal_code": "N2L3G1",
+ "shop_at": {
+  "name": "No Frills (Paul & Mallory's)",
+  "address": "24 Forwell Creek Rd, Waterloo"
+ },
+ "dinners": [
+  {
+   "day": "Sun Jan 3",
+   "name": "Kotlets (Persian beef & potato patties)",
+   "time": "40 min",
+   "site": "Tara's Multicultural Table",
+   "url": "https://tarasmulticulturaltable.com/kotlets-persian-burgers/",
+   "note": "Gluten-free as written. Use the 450 g pack of beef with 2 small russets, 1 yellow onion and 3 garlic cloves (about 9 patties; leftovers make a lunch). Cook the patties through. Serve with sliced tomato, cucumber, romaine and torn mint instead of fries.",
+   "dish": "persian kotlet",
+   "protein": "beef",
+   "cuisine": "persian",
+   "format": "fritters & cakes",
+   "hook": "Golden turmeric beef-and-potato patties, pan-crisped, with tomato, cucumber and fresh mint"
+  },
+  {
+   "day": "Mon Jan 4",
+   "name": "Pollo saltado (Peruvian chicken stir-fry)",
+   "time": "30 min",
+   "site": "GypsyPlate",
+   "url": "https://gypsyplate.com/pollo-saltado/",
+   "note": "Substitute GF tamari for the soy sauce. Move 2 frozen chicken breasts (~450 g) to the fridge Sunday morning; the rest of the bag stays frozen. Make 2/3 of the recipe with 1 red pepper and 2 tomatoes. Use 1 tbsp sambal oelek in place of the ají amarillo paste and rice vinegar for the vinegar. Bake about half the bag of fries (check the label is GF) and serve over jasmine rice.",
+   "dish": "pollo saltado",
+   "protein": "chicken",
+   "cuisine": "peruvian",
+   "format": "stir-fry",
+   "hook": "Peruvian-Chinese wok chicken with tomatoes and red onion, tossed with crisp fries over rice"
+  },
+  {
+   "day": "Tue Jan 5",
+   "name": "Brazilian coconut shrimp stew (moqueca de camarão)",
+   "time": "30 min",
+   "site": "MyGourmetConnection",
+   "url": "https://www.mygourmetconnection.com/brazilian-shrimp-stew/",
+   "note": "Move the frozen shrimp to the fridge Monday night. Make half the recipe with the 300 g bag of shrimp, 1 red pepper, 1 tomato and about 200 mL of the coconut milk (save the rest for Friday). Cook the shrimp until pink and opaque. Serve over jasmine rice.",
+   "dish": "shrimp moqueca",
+   "protein": "shrimp",
+   "cuisine": "brazilian",
+   "format": "soup & stew",
+   "hook": "Jumbo shrimp poached in coconut milk with sweet pepper, tomato, lime and cilantro"
+  },
+  {
+   "day": "Wed Jan 6",
+   "name": "Vegan larb (crispy tofu lettuce cups)",
+   "time": "30 min",
+   "site": "Connoisseurus Veg",
+   "url": "https://www.connoisseurusveg.com/vegan-larb/",
+   "note": "Substitute GF tamari for both the soy sauce and the dark soy sauce. Use the whole tofu block for 2 and a red onion for the shallots. Toast the rice powder from the jasmine rice you have. Use 1 tsp sambal oelek if there's no Thai chili. Serve in romaine leaves with sliced cucumber.",
+   "dish": "tofu larb",
+   "protein": "tofu",
+   "cuisine": "lao",
+   "format": "salad",
+   "hook": "Browned crumbled tofu with toasted-rice crunch, lime, mint and fried shallots in lettuce cups"
+  },
+  {
+   "day": "Thu Jan 7",
+   "name": "Lebanese mujadara (lentils & rice with crispy onions)",
+   "time": "40 min",
+   "site": "Unicorns in the Kitchen",
+   "url": "https://www.unicornsinthekitchen.com/mujadara-lentils-rice-crispy-onions/",
+   "note": "Gluten-free as written. Make half the recipe: 3/4 cup brown or green lentils, 3/4 cup rice, 2 onions (1 sliced for the crispy onions, 1 chopped) and 2 cups water. The rest of the lentil bag keeps for another week.",
+   "dish": "mujadara",
+   "protein": "beans",
+   "cuisine": "lebanese",
+   "format": "rice dish",
+   "hook": "Cumin-and-cinnamon lentils and rice under a heap of deeply browned crispy onions"
+  },
+  {
+   "day": "Fri Jan 8",
+   "name": "Sri Lankan egg curry",
+   "time": "40 min",
+   "site": "Cook's Hideout",
+   "url": "https://www.cookshideout.com/srilankan-egg-curry-recipe",
+   "note": "Use 4 eggs, 1 yellow onion and the rest of the coconut milk (~250 mL) for 2. Boil the eggs while the onion cooks and cook them until the yolks are set. Use 2 tsp store-bought mild curry powder in place of the homemade blend (check the label is GF), a pinch of ground cinnamon for the stick, and skip the fenugreek if you don't have it. Serve over jasmine rice with cilantro.",
+   "dish": "sri lankan egg curry",
+   "protein": "eggs",
+   "cuisine": "sri lankan",
+   "format": "curry",
+   "hook": "Hard-boiled eggs simmered in a coconut curry with green chilies, turmeric and cinnamon"
+  }
+ ],
+ "groceries": [
+  {
+   "section": "Proteins",
+   "name": "Medium ground beef, ~450 g",
+   "qty": "1 pack",
+   "price": "~$5.99",
+   "est": 5.99,
+   "note": "Sunday kotlets."
+  },
+  {
+   "section": "Proteins",
+   "name": "No Frills frozen boneless chicken breast, 1.25 kg",
+   "qty": "1 bag",
+   "price": "$10.00",
+   "est": 10.0,
+   "note": "Monday pollo saltado (~450 g); the rest stays frozen for another week. No Frills sale ($3.63/lb)."
+  },
+  {
+   "section": "Proteins",
+   "name": "SeaQuest Pacific raw white shrimp, 16–20/lb, 300 g (frozen)",
+   "qty": "1 bag",
+   "price": "$8.00",
+   "est": 8.0,
+   "note": "Tuesday moqueca. No Frills sale."
+  },
+  {
+   "section": "Proteins",
+   "name": "Rooster extra-firm tofu, 454 g",
+   "qty": "1",
+   "price": "$1.88",
+   "est": 1.88,
+   "note": "Wednesday larb. No Frills sale."
+  },
+  {
+   "section": "Proteins",
+   "name": "Large eggs, 18-pack",
+   "qty": "1",
+   "price": "~$6.49",
+   "est": 6.49,
+   "note": "Weekly staple — breakfast hash (1 dozen) + Friday egg curry (4). No egg ad beats No Frills this week."
+  },
+  {
+   "section": "Produce",
+   "name": "Farmer's Market yellow onions, 3 lb bag",
+   "qty": "1",
+   "price": "$2.99",
+   "est": 2.99,
+   "note": "Kotlets, mujadara (2), egg curry, moqueca + breakfast hash. No Frills sale."
+  },
+  {
+   "section": "Produce",
+   "name": "Red onions",
+   "qty": "2",
+   "price": "~$0.60 ea",
+   "est": 1.2,
+   "note": "Pollo saltado + larb (for the shallots)."
+  },
+  {
+   "section": "Produce",
+   "name": "Red peppers, pkg of 4",
+   "qty": "1",
+   "price": "$4.99",
+   "est": 4.99,
+   "note": "Pollo saltado (1) + moqueca (1) + breakfast hash (2). No Frills sale."
+  },
+  {
+   "section": "Produce",
+   "name": "Russet potatoes",
+   "qty": "2 small",
+   "price": "~$0.65 ea",
+   "est": 1.3,
+   "note": "Sunday kotlets."
+  },
+  {
+   "section": "Produce",
+   "name": "Roma tomatoes",
+   "qty": "5",
+   "price": "~$0.50 ea",
+   "est": 2.5,
+   "note": "Kotlets (2), pollo saltado (2), moqueca (1)."
+  },
+  {
+   "section": "Produce",
+   "name": "English cucumber",
+   "qty": "1",
+   "price": "$1.79",
+   "est": 1.79,
+   "note": "Kotlet plate + larb. No Frills sale."
+  },
+  {
+   "section": "Produce",
+   "name": "Romaine hearts, pkg of 2",
+   "qty": "1",
+   "price": "$3.99",
+   "est": 3.99,
+   "note": "Larb lettuce cups + kotlet plate. No Frills sale."
+  },
+  {
+   "section": "Produce",
+   "name": "Cilantro + mint, 1 bunch each",
+   "qty": "2 bunches",
+   "price": "$0.99 ea",
+   "est": 1.98,
+   "note": "Cilantro: pollo saltado, moqueca, larb, egg curry. Mint: larb + kotlets. FreshCo ad (plain produce) vs No Frills ~$1.29 a bunch.",
+   "match": {
+    "flyer_id": 8291596,
+    "item_id": 1062804943
+   },
+   "nf_est": 2.58,
+   "nf_basis": "estimate"
+  },
+  {
+   "section": "Produce",
+   "name": "Limes",
+   "qty": "2",
+   "price": "~$0.50 ea",
+   "est": 1.0,
+   "note": "Moqueca + larb."
+  },
+  {
+   "section": "Produce",
+   "name": "Green onions",
+   "qty": "1 bunch",
+   "price": "~$1.29",
+   "est": 1.29,
+   "note": "Larb + moqueca."
+  },
+  {
+   "section": "Produce",
+   "name": "Garlic",
+   "qty": "1 head",
+   "price": "~$0.99",
+   "est": 0.99,
+   "note": "Most dinners."
+  },
+  {
+   "section": "Produce",
+   "name": "Fresh ginger",
+   "qty": "small knob",
+   "price": "~$0.50",
+   "est": 0.5,
+   "note": "Pollo saltado."
+  },
+  {
+   "section": "Produce",
+   "name": "Green chilies (or jalapeños)",
+   "qty": "2",
+   "price": "~$0.25 ea",
+   "est": 0.5,
+   "note": "Friday egg curry."
+  },
+  {
+   "section": "Pantry",
+   "name": "PC Blue Menu brown or green lentils, 900 g",
+   "qty": "1",
+   "price": "$3.50",
+   "est": 3.5,
+   "note": "Thursday mujadara (3/4 cup; the rest keeps). Superstore ad — ask to match it to the same PC Blue Menu lentils at No Frills.",
+   "match": {
+    "flyer_id": 8295705,
+    "item_id": 1063350761
+   },
+   "nf_est": 4.29,
+   "nf_basis": "estimate"
+  },
+  {
+   "section": "Pantry",
+   "name": "McCain Superfries, 454–800 g (frozen)",
+   "qty": "1 bag",
+   "price": "$2.88",
+   "est": 2.88,
+   "note": "Monday pollo saltado — check the label is GF. No Frills sale."
+  },
+  {
+   "section": "Pantry",
+   "name": "Rooster coconut milk, 598 mL",
+   "qty": "1",
+   "price": "$1.50",
+   "est": 1.5,
+   "note": "Moqueca (~200 mL) + egg curry (the rest). No Frills sale."
+  },
+  {
+   "section": "Pantry",
+   "name": "Ground turmeric",
+   "qty": "1 small jar",
+   "price": "~$2.49",
+   "est": 2.49,
+   "note": "Kotlets + egg curry."
+  },
+  {
+   "section": "Pantry",
+   "name": "Mild curry powder",
+   "qty": "1 small jar",
+   "price": "~$2.99",
+   "est": 2.99,
+   "note": "Friday egg curry — check the label is GF."
+  },
+  {
+   "section": "Pantry",
+   "name": "Silk unsweetened almond milk, 1.89 L",
+   "qty": "1",
+   "price": "$3.25",
+   "est": 3.25,
+   "note": "Weekly staple. No Frills sale."
+  },
+  {
+   "section": "Pantry",
+   "name": "Frozen hash brown / diced potatoes, ~1 kg",
+   "qty": "1",
+   "price": "~$3.99",
+   "est": 3.99,
+   "note": "Weekly staple — breakfast hash; check the label is GF / no wheat coating. No hash brown ad beats No Frills this week."
+  }
+ ],
+ "have_already": [
+  "Rooster rice, 2 kg (Dec 20) — saltado, moqueca, larb, mujadara, egg curry",
+  "Sambal oelek / chili garlic sauce (Nov 29) — saltado + larb"
+ ],
+ "pantry": [
+  "GF tamari",
+  "Rice vinegar",
+  "Honey or brown sugar",
+  "Ground cumin",
+  "Dried oregano",
+  "Ground cinnamon",
+  "Red pepper flakes & cayenne",
+  "Olive oil & neutral oil",
+  "Salt & pepper"
+ ]
+}
